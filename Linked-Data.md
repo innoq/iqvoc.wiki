@@ -43,4 +43,4 @@ Become a part of the global Linked Data network and benefit from the improved vi
 * [Semantic Network Service (SNS)](http://innoq.com/de/referenzen/sns)
 * [[Linked Environment Data]]
 * [Umweltprobenbank](http://innoq.com/de/referenzen/upbweb) of the German Federal Environment Agency
-* Semantic Understanding of Relationships and Facts ([SURF](/de/referenzen/surf)) at Deutsche Bank
+* Semantic Understanding of Relationships and Facts ([SURF](http://innoq.com/de/referenzen/surf)) at Deutsche Bank
