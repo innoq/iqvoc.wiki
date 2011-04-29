@@ -39,7 +39,7 @@ Become a part of the global Linked Data network and benefit from the improved vi
 
 ### Further Reading
 
-* Open Source Vocabulary Management System [[iQvoc]]
+* Open Source Vocabulary Management System [iQvoc](https://github.com/innoq/iqvoc/wiki/Home)
 * [Semantic Network Service (SNS)](http://innoq.com/de/referenzen/sns)
 * [[Linked Environment Data]]
 * [Umweltprobenbank](http://innoq.com/de/referenzen/upbweb) of the German Federal Environment Agency
