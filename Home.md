@@ -7,7 +7,7 @@ iQvoc covers a comprehensive list of capabilities:
 * import/export of existing vocabularies in SKOS format
 * multilingual interface and navigation in common Web browsers
 * editorial control for registered users
-* use of the vocabulary within the [Linked Data](/themen/linked-data) network
+* use of the vocabulary within the [[Linked Data]] network
 
 iQvoc employs modern technologies and modular architecture which enables easy extensibility.
 iQvoc is licensed under the [Apache 2.0](http://www.apache.org/licenses/LICENSE-2.0.html) open source license.
