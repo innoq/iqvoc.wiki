@@ -48,10 +48,10 @@ iQvoc is currently being employed for [Linked Environment Data](/themen/linked-d
 
 In preparation:
 
-* Geo-Thesaurus of the German Federal Environment Agency â€“ SKOS extended with [Geonames Ontology](http://www.geonames.org/ontology/) elements
-* Environmental Chronicle of the German Federal Environment Agency â€“ SKOS extended with [Event Ontology](http://motools.sourceforge.net/event/event.html) elements
-* replacement of the technologically obsolete [Semantic Network Service (SNS)](/referenzen/sns) with RESTful service extensions of iQvoc
+* Geo-Thesaurus of the German Federal Environment Agency SKOS extended with [Geonames Ontology](http://www.geonames.org/ontology/) elements
+* Environmental Chronicle of the German Federal Environment Agency SKOS extended with [Event Ontology](http://motools.sourceforge.net/event/event.html) elements
+* replacement of the technologically obsolete [Semantic Network Service (SNS)](http://innoq.com/de/referenzen/sns) with RESTful service extensions of iQvoc
 
 ## Our Offer For You
 
-Each enterprise has its own language, which represents the respective subject matter and constitutes an expression of the corporate culture. We can advise you on the formalization of your corporate vocabulary, based on existing glossaries and by analyzing key publications and interviews. This provides you with an RDF schema and a corporate thesaurus which you can maintain and make available on the web using [iQvoc](/de/themen/linked-data/iQvoc).
+Each enterprise has its own language, which represents the respective subject matter and constitutes an expression of the corporate culture. We can advise you on the formalization of your corporate vocabulary, based on existing glossaries and by analyzing key publications and interviews. This provides you with an RDF schema and a corporate thesaurus which you can maintain and make available on the web using [[iQvoc]].
