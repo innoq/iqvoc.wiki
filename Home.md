@@ -38,7 +38,7 @@ iQvoc supports [Linked Data](/themen/linked-data), including content negotiation
 
 SKOS mapping properties are used for interlinking. This interlinking can be partially automated with [Silk](http://www4.wiwiss.fu-berlin.de/bizer/silk/) - A Link Discovery Framework for the Web of Data.
 
-iQvoc is currently being employed for [Linked Environment Data](/themen/linked-data/led).
+iQvoc is currently being employed for [[Linked Environment Data]]).
 
 ## Usage Examples
 
