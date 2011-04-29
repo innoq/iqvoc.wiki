@@ -34,7 +34,7 @@ Available roles include editors, publishers, administrators and guests. The work
 
 ## Vocabularies Within the Linked Data Network
 
-iQvoc supports [Linked Data](/themen/linked-data), including content negotiation. Depending on the MIME type, the same concept URI returns HTML, RDF/XML or Turtle syntax. Combined with a triple store, a SPARQL end point can be provided.
+iQvoc supports [[Linked Data]], including content negotiation. Depending on the MIME type, the same concept URI returns HTML, RDF/XML or Turtle syntax. Combined with a triple store, a SPARQL end point can be provided.
 
 SKOS mapping properties are used for interlinking. This interlinking can be partially automated with [Silk](http://www4.wiwiss.fu-berlin.de/bizer/silk/) - A Link Discovery Framework for the Web of Data.
 
