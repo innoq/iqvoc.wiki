@@ -77,6 +77,4 @@ In preparation:
 * Environmental Chronicle of the German Federal Environment Agency SKOS extended
   with [Event Ontology](http://motools.sourceforge.net/event/event.html)
   elements
-* replacement of the technologically obsolete
-  [Semantic Network Service](http://innoq.com/de/referenzen/sns) ([[SNS]]) with
-  RESTful service extensions of iQvoc
+* replacement of the technologically obsolete Semantic Network Service ([[SNS]]) with RESTful service extensions of iQvoc
