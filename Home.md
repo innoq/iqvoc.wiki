@@ -10,7 +10,7 @@ As a demo, we have deployed a [sandbox thesaurus](http://iqvoc.innoq.com/) based
 
 Those who want to explore the editing features of iQvoc need an account. You may request a personal editing account [here](mailto:iqvoc@innoq.com) and become part of the sandbox editorial team! Log in and do what you want (we may reset the sandbox data now and then).
 
-Those who want to stay informed and maybe join the discussion can also subsribe to our new [public mailing list](https://internal.innoq.com/mailman/listinfo/iqvoc).
+Those who want to stay informed and maybe join the discussion can also subsribe to our new public mailing list.
 
 Hope to see you SKOSified with iQvoc soon!
 
