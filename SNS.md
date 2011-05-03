@@ -1,6 +1,6 @@
 ## Semantic Network Service (SNS)
 
-SNS's main focus is the provision of services on the Web which allow information systems to add semantic functionality without having to implement this themselves.
+SNS is a predecessor of iQvoc and will be replaced by iQvoc technology step by step. Its main focus is the provision of services on the Web which allow information systems to add semantic functionality without having to implement this themselves.
 
 ### Background
 
