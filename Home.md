@@ -15,6 +15,6 @@ Those who want to stay informed and maybe join the discussion can also subscribe
 Hope to see you SKOSified with iQvoc soon!
 
 Kind regards,
-the iQvoc team.
+the iQvoc team at [innoQ Deutschland GmbH](http://innoq.com).
 
-
+[[innoq.png]]
