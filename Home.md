@@ -16,6 +16,5 @@ Hope to see you SKOSified with iQvoc soon!
 
 Kind regards,
 the iQvoc team.
-.
 
 
