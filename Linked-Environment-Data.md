@@ -1,6 +1,6 @@
 ## Linked Environment Data
 
-Since 2010 several projects of the German Federal Environment Agency (FEA) have been contributing to the creation of a public data network based on [[Linked Data]]. This effort was started with the [Umweltprobenbank](http://innoq.com/de/referenzen/upbweb) (UPB) and the [Semantic Network Service](http://innoq.com/de/referenzen/sns) (SNS), with further information systems being considered for inclusion. It is part of an international collaboration effort with the [Ecoinformatics Initiative](http://www.eea.europa.eu/cooperations/eco-informatics). innoQ is instrumental in enabling the implementation using the Linked Data approach.
+Since 2010 several projects of the German Federal Environment Agency (FEA) have been contributing to the creation of a public data network based on [[Linked Data]]. This effort was started with the [Environmental Specimen Bank (ESB)](http://innoq.com/de/referenzen/upbweb) (UPB) and the [Semantic Network Service](http://innoq.com/de/referenzen/sns) (SNS), with further information systems being considered for inclusion. It is part of an international collaboration effort with the [Ecoinformatics Initiative](http://www.eea.europa.eu/cooperations/eco-informatics). innoQ is instrumental in enabling the implementation using the Linked Data approach.
 
 ### Linked Data and Environmental Informationen
 
@@ -13,7 +13,7 @@ It is these shortcomings that the [[Linked Data]] data approach is meant to over
 
 ### Interlinking the Umweltprobenbank
 
-The [Umweltprobenbank](http://innoq.com/de/referenzen/upbweb) records the accumulation of (harmful) substances in test subjects at certain locations and times. However the UPB itself is not responsible for the comprehensive description of all relevant elements, so specialized information should be referenced instead. For substances such data is provided by [GSBL](http://www.gsbl.de/), for species there is [EUNIS](http://eunis.eea.europa.eu/), for locations and times [SNS](/de/referenzen/sns)'s geo thesaurus and environmental chronicle, respectively. The environmental thesaurus (UMTHES) provides an overarching envelope which is in turn linked with the international [GEMET](http://www.eionet.europa.eu/gemet).
+The [Environmental Specimen Bank](http://innoq.com/de/referenzen/upbweb) records the accumulation of (harmful) substances in test subjects at certain locations and times. However the UPB itself is not responsible for the comprehensive description of all relevant elements, so specialized information should be referenced instead. For substances such data is provided by [GSBL](http://www.gsbl.de/), for species there is [EUNIS](http://eunis.eea.europa.eu/), for locations and times [SNS](/de/referenzen/sns)'s geo thesaurus and environmental chronicle, respectively. The environmental thesaurus (UMTHES) provides an overarching envelope which is in turn linked with the international [GEMET](http://www.eionet.europa.eu/gemet).
 
 Each record in the UPB can link directly to the information from those specialized systems. Ideally those provide a backreference, enabling two-way navigation.
 
@@ -39,6 +39,6 @@ Based on this, further visualization services can be implemented, e.g. as is bei
 
 ### innoQ's Contribution
 
-* innoQ designs und implements Linked Data technologies for both the [Semantic Network Service (SNS)](/de/referenzen/sns) and [UPB](http://innoq.com/de/referenzen/upbweb).
-* We maintain und coordinate development of the iQvoc open source framework.
+* innoQ designs und implements Linked Data technologies for both the [Semantic Network Service (SNS)](sns) and [Environmental Specimen Bank](http://innoq.com/de/referenzen/upbweb).
+* We maintain und coordinate development of the [iQvoc](about-iQvoc) open source framework.
 * We contribute to the coordination and expansion of the Linked Data initiative through active participation in the [W3C eGov Interest Group](http://www.w3.org/egov/wiki/Linked_Environment_Data), the [Ecoinformatics Initiative](http://www.eea.europa.eu/cooperations/eco-informatics) as well as via numerous workshops und conferences.
