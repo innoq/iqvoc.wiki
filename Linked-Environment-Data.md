@@ -1,6 +1,6 @@
 ## Linked Environment Data
 
-Since 2010 several projects of the German Federal Environment Agency (FEA) have been contributing to the creation of a public data network based on [[Linked Data]]. This effort was started with the [Environmental Specimen Bank (ESB)](http://innoq.com/de/referenzen/upbweb) (UPB) and the [Semantic Network Service](http://innoq.com/de/referenzen/sns) (SNS), with further information systems being considered for inclusion. It is part of an international collaboration effort with the [Ecoinformatics Initiative](http://www.eea.europa.eu/cooperations/eco-informatics). innoQ is instrumental in enabling the implementation using the Linked Data approach.
+Since 2010 several projects of the German Federal Environment Agency (FEA) have been contributing to the creation of a public data network based on [[Linked Data]]. This effort was started with the [Environmental Specimen Bank](http://innoq.com/de/referenzen/upbweb) (ESB) and the [Semantic Network Service](sns) (SNS), with further information systems being considered for inclusion. It is part of an international collaboration effort with the [Ecoinformatics Initiative](http://www.eea.europa.eu/cooperations/eco-informatics). innoQ is instrumental in enabling the implementation using the Linked Data approach.
 
 ### Linked Data and Environmental Informationen
 
@@ -11,9 +11,9 @@ Linking environmental data and terminology has been of interest to the FEA since
 
 It is these shortcomings that the [[Linked Data]] data approach is meant to overcome.
 
-### Interlinking the Umweltprobenbank
+### Interlinking the Environmental Specimen Bank
 
-The [Environmental Specimen Bank](http://innoq.com/de/referenzen/upbweb) records the accumulation of (harmful) substances in test subjects at certain locations and times. However the UPB itself is not responsible for the comprehensive description of all relevant elements, so specialized information should be referenced instead. For substances such data is provided by [GSBL](http://www.gsbl.de/), for species there is [EUNIS](http://eunis.eea.europa.eu/), for locations and times [SNS](/de/referenzen/sns)'s geo thesaurus and environmental chronicle, respectively. The environmental thesaurus (UMTHES) provides an overarching envelope which is in turn linked with the international [GEMET](http://www.eionet.europa.eu/gemet).
+The [Environmental Specimen Bank](http://innoq.com/de/referenzen/upbweb) records the accumulation of (harmful) substances in test subjects at certain locations and times. However the UPB itself is not responsible for the comprehensive description of all relevant elements, so specialized information should be referenced instead. For substances such data is provided by [GSBL](http://www.gsbl.de/), for species there is [EUNIS](http://eunis.eea.europa.eu/), for locations and times [SNS](sns)'s geo thesaurus and environmental chronicle, respectively. The environmental thesaurus (UMTHES) provides an overarching envelope which is in turn linked with the international [GEMET](http://www.eionet.europa.eu/gemet).
 
 Each record in the UPB can link directly to the information from those specialized systems. Ideally those provide a backreference, enabling two-way navigation.
 
