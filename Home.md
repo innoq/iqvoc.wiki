@@ -1,3 +1,5 @@
+# Home
+
 ## Quick Links
 
 * [[Getting Started]]
