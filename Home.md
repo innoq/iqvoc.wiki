@@ -1,3 +1,9 @@
+# Quick Links
+
+* [[Getting Started]]
+
+# News
+
 ## iQvoc 3.0 released
 
 6th May 2011
