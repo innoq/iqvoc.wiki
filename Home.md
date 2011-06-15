@@ -1,10 +1,10 @@
-# Quick Links
+## Quick Links
 
 * [[Getting Started]]
 
-# News
+## News
 
-## iQvoc 3.0 released
+### iQvoc 3.0 released
 
 6th May 2011
 
