@@ -1,3 +1,5 @@
+Architecture
+
 Introduction and Goals
 ======================
 
@@ -123,6 +125,8 @@ JavaScript widgets to simplify navigation and data entry:
   simplifies entry of dates
 * autocomplete
   provides in-place suggestions when entering references
+* jit-rgraph
+  used to visualize concept and label relations
 
 See
 [client dependencies](https://github.com/innoq/iqvoc/blob/master/docs/client_dependencies.md)
