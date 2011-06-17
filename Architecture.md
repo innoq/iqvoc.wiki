@@ -1,8 +1,8 @@
 Introduction and Goals
 ======================
 
-iQvoc is a Web-based vocabulary management framework which provides an
-intuitive user interface while Semantic Web interoperability.
+iQvoc is a Web-based vocabulary management framework which provides both an
+intuitive user interface and Semantic Web interoperability.
 
 iQvoc supports vocabularies that are common to many knowledge organization
 systems, such as:
@@ -25,7 +25,8 @@ vocabularies:
 Context
 =======
 
-iQvoc is actively being developed by innoQ and is being employed in a variety of diverse projects.
+iQvoc is actively being developed by innoQ and is being employed in a variety
+of diverse projects.
 
 
 Infrastructure
@@ -99,22 +100,21 @@ Class Diagram
 (generated with [graph-easy](http://bloodgate.com/perl/graph/manual/) from
 [[Class Diagram]])
 
+Note that this diagram only provides a high-level overview; for each class
+presented here there are sub-classes implementing specific behavior.
+
 
 Components
 ==========
 
-iQvoc makes use of Rails Engines to provide extensibility and reuse. Individual
+iQvoc makes use of Rails engines to provide extensibility and reuse. Individual
 projects can make use of the iQvoc framework and customize default settings by
-extending the Iqvoc module (lib/iqvoc.rb).
-
-NB: Due to limitations of Ruby on Rails 3.0, iQvoc applications currently extend
-the iQvoc framework rather than using it as a dependency. This will be revisited
-in future versions, as engines are to become more flexible in Ruby on Rails 3.1.
+extending the Iqvoc module - see [[Getting Started]] for details.
 
 Client-side
 -----------
 
-iQvoc's user interface employs progressive enhancements, providing a variety of
+iQvoc's user interface employs progressive enhancement, providing a variety of
 JavaScript widgets to simplify navigation and data entry:
 
 * treeview
@@ -123,6 +123,10 @@ JavaScript widgets to simplify navigation and data entry:
   simplifies entry of dates
 * autocomplete
   provides in-place suggestions when entering references
+
+See
+[client dependencies](https://github.com/innoq/iqvoc/blob/master/docs/client_dependencies.md)
+for a complete list of third-party dependencies.
 
 Configuration
 -------------
@@ -164,9 +168,7 @@ Editing and Publication
 Import
 ------
 
-Since there is no generic RDF import mechanism yet, projects currently provide
-their own import scripts. This is typically implemented as a Rake task (e.g.
-lib/tasks/import.rake; `rake iqvoc_spez:import:file FILE=data.nt`).
+See [[Importing]].
 
 
 Process Flow
