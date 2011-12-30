@@ -55,7 +55,7 @@ Before open sourcing iQvoc we introduced some major API changes and feature exte
   SKOXL labels can have their own relations between each other and therefore their own URIs.
   We decided that SKOSXL should not be a core functionality; that lead to the extraction of iqvoc_skosxl
   into a separate library.
-* SKOS importer
+* SKOS importer<br>
   iQvoc is able to import standard and valid SKOS data.
 
 [SKOSXL]: http://www.w3.org/TR/skos-reference/skos-xl.html
