@@ -88,6 +88,8 @@ As an authentication library we chose Authlogic because of its unintrusive appro
 
 HTML-Rendering is done via standard Rails ERb templates. Additionally we implemented RDF rendering in either Turtle as well as RDF-XML in the form of a DSL and extracted it as the open source project [IqRdf].
 
+As iQvoc provides RDF rendering in multiple formats it can be easily connected to Triple Stores like Virtuozo.
+
 [CanCan]: http://github.com/ryanb/cancan
 [IqRdf]: http://github.com/innoq/iq_rdf
 
