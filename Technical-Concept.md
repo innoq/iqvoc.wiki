@@ -71,10 +71,26 @@ Example: If one wants to extend iQvoc's standard SKOS concept relations, a new r
 
 [SKOS]: http://www.w3.org/2004/02/skos/
 
-### 5.1 Model diagram
-Because of the many typed relations between models the diagram only shows a highly simplified schema of the application's model classes.
+### 5.1 Diagrams
+
+#### 5.1.1 Class diagram
+Because of the many typed relations between models the diagram only shows a simplified schema of the iQvoc's model classes.
 
 ![Class diagram](class_diagram.png)
+
+**Remarks**:
+
+* Matches are currently implemented as a 1..n association for concepts. A Match instance provides a string attribute that can point to another concept URI in the web.
+* Collections can contain both concepts as well as collections - thus concepts can be organized in a hierarchical way.
+
+#### 5.1.2 Standard SKOS diagram
+This is the standard SKOS class diagram:
+
+**Comparison to iQvoc's model schema**:
+
+* There is no thesaurus class. An iQvoc installation is self contained and represents a thesaurus instance. 
+  Multiple thesauri can be managed by installing multiple iQvoc instances. Connecting concepts can be done with *matches*.
+* Concept groups and schemes can be implemented by using collections.
 
 ### 5.2 Infrastructure
 iQvoc employs two engineered layers of infrastructure, the server- and the client side.
