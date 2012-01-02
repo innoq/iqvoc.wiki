@@ -84,7 +84,8 @@ Because of the many typed relations between models the diagram only shows a simp
 * Collections can contain both concepts as well as collections - thus concepts can be organized in a hierarchical way.
 
 #### 5.1.2 Standard SKOS diagram
-This is the standard SKOS class diagram:
+
+![Standard SKOS class diagram](class_diagram_skos.png)
 
 **Comparison to iQvoc's model schema**:
 
