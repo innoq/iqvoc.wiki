@@ -97,7 +97,7 @@ The main goals we wanted to achieve by designing the architecture outlined in th
 ### 5.2 Diagrams
 
 #### 5.2.1 Class diagram
-Because of the many typed relations between models the diagram only shows a simplified schema of the iQvoc's model classes.
+Because of the many typed relations between models the diagram only shows a simplified schema of iQvoc's model classes.
 
 ![Class diagram](class_diagram.png)
 
