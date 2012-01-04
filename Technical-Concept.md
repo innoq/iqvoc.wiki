@@ -87,7 +87,7 @@ The main goals we wanted to achieve by designing the architecture outlined in th
   or extensions of core functionality. This may be also convenient for quick production- or demo-installations as 
   well as tryouts.
 * **Deep integration into the Semantic Web**<br>
-  Supporting [SKOS] incorporates support for concept representations in different [RDF] (Resource Description 
+  Supporting [SKOS] incorporates support for concept representations in different [RDF][] (Resource Description 
   Framework) formats. We wanted to be able to implement the various RDF views in a concise and DRY (Don't Repeat
   Yourself) way. Along with that came the requirement to support the import of standard SKOS data in different RDF 
   formats into an iQvoc instance.
