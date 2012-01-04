@@ -71,9 +71,32 @@ Example: If one wants to extend iQvoc's standard SKOS concept relations, a new r
 
 [SKOS]: http://www.w3.org/2004/02/skos/
 
-### 5.1 Diagrams
+### 5.1 Goals
+The main goals we wanted to achieve by designing the architecture outlined in this main chapter were:
 
-#### 5.1.1 Class diagram
+* **iQvoc as a framework**<br>
+  We wanted to be able to reuse a specific amount of code over and over again - the typical case of a framework.
+  Copying parts or the whole core logic were definitely not an option in regards to several thesauri and
+  vocabulary projects for customers. Vocabulary applications embedding iQvoc should still remain customizable.
+  Because of the inherent complexity of abstraction and generalization that comes along with creating a software 
+  framework this goal was also the one on the list that had the biggest impact on our architectural design 
+  decisions.
+* **iQvoc as a standalone application**<br>
+  Besides the need to reuse iQvoc as a framework for applications employing vendor-specific customizations
+  we wanted the software to be runnable as a standalone application for cases that do not require modifications 
+  or extensions of core functionality. This may be also convenient for quick production- or demo-installations as 
+  well as tryouts.
+* **Deep integration into the Semantic Web**<br>
+  Supporting [SKOS] incorporates support for concept representations in different [RDF] (Resource Description 
+  Framework) formats. We wanted to be able to implement the various RDF views in a concise and DRY (Don't Repeat
+  Yourself) way. Along with that came the requirement to support the import of standard SKOS data in different RDF 
+  formats into an iQvoc instance.
+
+[RDF]: http://www.w3.org/RDF/
+
+### 5.2 Diagrams
+
+#### 5.2.1 Class diagram
 Because of the many typed relations between models the diagram only shows a simplified schema of the iQvoc's model classes.
 
 ![Class diagram](class_diagram.png)
@@ -83,7 +106,7 @@ Because of the many typed relations between models the diagram only shows a simp
 * Matches are currently implemented as a 1..n association for concepts. A Match instance provides a string attribute that can point to another concept URI in the web.
 * Collections can contain both concepts as well as collections - thus concepts can be organized in a hierarchical way.
 
-#### 5.1.2 Standard SKOS diagram
+#### 5.2.2 Standard SKOS diagram
 
 ![Standard SKOS class diagram](class_diagram_skos.png)
 
@@ -93,10 +116,10 @@ Because of the many typed relations between models the diagram only shows a simp
   Multiple thesauri can be managed by installing multiple iQvoc instances. Connecting concepts can be done with *matches*.
 * Concept groups and schemes can be implemented by using collections.
 
-### 5.2 Infrastructure
+### 5.3 Infrastructure
 iQvoc employs two engineered layers of infrastructure, the server- and the client side.
 
-#### 5.2.1 Server-side
+#### 5.3.1 Server-side
 On the server side iQvoc is based on Ruby on Rails 3 - it's compatible with a variety of SQL databases. Because of it's relational database schema it's not compatible with NoSQL databases or key-value stores.
 
 The model layer is implemented using Rails' standard ActiveRecord. Many model classes make heavy use of Single Table Inheritance (STI).
@@ -110,7 +133,7 @@ As iQvoc provides RDF rendering in multiple formats it can be easily connected t
 [CanCan]: http://github.com/ryanb/cancan
 [IqRdf]: http://github.com/innoq/iq_rdf
 
-#### 5.2.2 Client-side
+#### 5.3.2 Client-side
 
 iQvoc's user interface employs progressive enhancement by making use of jQuery, providing a variety of
 JavaScript widgets to simplify navigation and data entry:
@@ -124,10 +147,10 @@ JavaScript widgets to simplify navigation and data entry:
 * jit-rgraph
   used to visualize concept and label relations
 
-### 5.3 Modularization
+### 5.4 Modularization
 Strong use of modularization enables us to develop and maintain a full-featured core software whilst being able to extend it easily with new features or replace core logic. This chapter outlines some of the important modularization techniques we used.
 
-#### 5.3.1 Rails Engines
+#### 5.4.1 Rails Engines
 Rails 2.3 introduced a very mighty new feature called "Rails Engines". By using engines one can hook up Rails applications into another. The whole iQvoc architecture is based on this technique. Rails 3 bumped the engine feature to a more advanced level and enabled complete "mountable apps".
 
 There are two ways the iQvoc core system can be used:
@@ -149,7 +172,7 @@ In order to be able to run iQvoc either as a standalone application as well as a
 
 This works since the constant `Iqvoc::Application` is only available when iQvoc is booted as a standalone Rails application.
 
-### 5.4 Configuration
+### 5.5 Configuration
 The core configuration is implemented with a standard Ruby module. Independent of the given iQvoc setup (standalone or engine, see 5.3.1) it is encouraged to leave the standard configuration module `lib/iqvoc.rb` as is. Default configuration options are implemented with standard module attributes and can be overwritten.
 
 **Example**
@@ -158,22 +181,22 @@ The core configuration is implemented with a standard Ruby module. Independent o
     require "iqvoc"
     Iqvoc::Concept.base_class_name = "Concept::MyNamespace::Base"
 
-### 5.5 Dependency Management
+### 5.6 Dependency Management
 Dependencies are managed with [Bundler].
 
 [Bundler]: http://gembundler.com/
 
-### 5.6 SCM
+### 5.7 SCM
 Software configuration management is done with [git]. The open source [code] is hosted on [github].
 
 [git]: http://gitscm.org/
 [github]: http://github.com/
 [code]: http://github.com/innoq/iqvoc
 
-### 5.7 Release
+### 5.8 Release
 Every release gets its own git tag according to the project's versioning guidelines referenced in 5.8. Every release gets pushed to Rubygems as well so iQvoc can be installed via the standard Ruby package management system: `gem install iqvoc`.
 
-### 5.8 Versioning
+### 5.9 Versioning
 Whilst building iQvoc we made use of [Semantic Versioning][semver] in order to deliver a consistent and understandable versioning schema of the open source code.
 
 [semver]: http://semver.org/ "Semantic Versioning"
