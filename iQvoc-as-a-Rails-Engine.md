@@ -11,18 +11,17 @@ Probably your app comes with its own assets like CSS or JavaScript files. To pro
 
 ```
 app/assets/
-|- images
+├── images
 ├── javascripts
 │   ├── iqvoc_your_app_name
 │   │   ├── your_app_name.js
 │   │   ├── foo.js
-│   │   ├── bar.js
 │   │   └── manifest.js
 │   └── manifest.js
 └── stylesheets
     ├── iqvoc_your_app_name
     │   ├── your_app_name.css
-    │   ├── foo.css
+    │   ├── bar.css
     │   └── manifest.css
     └── manifest.css
 ```
