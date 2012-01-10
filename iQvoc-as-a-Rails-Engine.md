@@ -11,19 +11,19 @@ Probably your app comes with its own assets like CSS or JavaScript files. To pro
 
 ```
 app/assets/
-├── images
-├── javascripts
-│   ├── iqvoc_your_app_name
-│   │   ├── your_app_name.js
-│   │   ├── foo.js
-│   │   └── manifest.js
-│   └── manifest.js
-└── stylesheets
-    ├── iqvoc_your_app_name
-    │   ├── your_app_name.css
-    │   ├── bar.css
-    │   └── manifest.css
-    └── manifest.css
+|-- images
+|-- javascripts
+|   |-- iqvoc_your_app_name
+|   |   |-- your_app_name.js
+|   |   |-- foo.js
+|   |   `-- manifest.js
+|   `-- manifest.js
+`-- stylesheets
+    |-- iqvoc_your_app_name
+    |   |-- your_app_name.css
+    |   |-- bar.css
+    |   `-- manifest.css
+    `-- manifest.css
 ```
 
 Your top-level `manifest.[js|css]` files should contain some defaults in order to load iQvoc's core assets. As an example, we show the expected contents for JavaScript assets. The same pattern must be applied to your CSS asset manifest.
