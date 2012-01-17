@@ -189,10 +189,12 @@ iQvoc's user interface employs progressive enhancement by making use of jQuery, 
 #### 5.3.3 Main components
 The main components are:
 
-* **Bundler** for dependency management
-* **Ruby on Rails** as web application framework
-* **ActiveRecord** as ORM
-* **capybara_webkit** as integration test DSL
+* [Bundler](http://gembundler.com/) for dependency management
+* [Ruby on Rails](http://rubyonrails.org/) as web application framework
+* [ActiveRecord](http://api.rubyonrails.org/classes/ActiveRecord/Base.html) as ORM
+* [IqRdf] as RDF serializer
+* [capybara_webkit](https://github.com/thoughtbot/capybara-webkit) as integration test DSL with headless
+  browsing driver
 
 A detailed dependency graph can be found in the attachments. Please keep in mind that this can only be seen as a snapshot at the current point of time this document has been created or updated.
 
