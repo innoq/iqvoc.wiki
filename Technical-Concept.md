@@ -226,7 +226,7 @@ end
 This works because the constant `Iqvoc::Application` is only available when iQvoc is booted as a stand-alone Rails application.
 
 ### 5.5 APIs
-iQvoc provides several interfaces that allow the modification of core conventions.
+iQvoc provides several interfaces that allow the integration with the core framework.
 
 #### 5.5.1 Configuration
 The core configuration is implemented as a standard Ruby module and the most important part of the framework API. Independent of the given iQvoc setup (stand-alone or engine, see 5.3.1) it is encouraged to leave the standard configuration module `lib/iqvoc.rb` as is. Default configuration options are implemented as standard module attributes and can be overwritten.
