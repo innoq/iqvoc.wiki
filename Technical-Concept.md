@@ -159,12 +159,11 @@ Because of the many typed relations between models the domain model graphic only
 [SKOS Primer]: http://www.w3.org/TR/2008/WD-skos-primer-20080221
 
 ### 5.3 Infrastructure
-As a web application, iQvoc consists of two separate layers of infrastructure; the server- and the client-side.
 
 #### 5.3.1 Server-side
 On the server-side iQvoc is based on Ruby on Rails 3 - it is compatible with a variety of SQL databases. Due to its relational database schema it is not compatible with NoSQL databases or key-value stores.
 
-The model layer is implemented using Rails's ActiveRecord ORM. Many model classes make heavy use of Single Table Inheritance (STI).
+The model layer is implemented using Rails's ActiveRecord ORM. Many model classes make heavy use of Single Table Inheritance (STI). E.g. the different kinds of *notes* a concept can have are stored in the table *notes*. Some standard note types are: *Definitions*, *Change notes* and *Editorial notes*. Lots of the given classes share all of the attributes and don't employ big amounts of custom logic so STI comes up as a suitable pattern.
 
 As an authentication library we chose Authlogic because of its unintrusive approach. Authorization is implemented using the [CanCan] library.
 
