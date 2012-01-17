@@ -255,6 +255,11 @@ Every release has its own Git tag and gets pushed to [Rubygems] as well so iQvoc
 [semver]: http://semver.org/ "Semantic Versioning"
 [Rubygems]: http://rubygems.org/
 
+### 5.9 Setup
+iQvoc is targeted on maintaining a single thesaurus in a single application. The application is not multi-client-capable in the meaning of managing multiple thesauri within one application though this requirement can be accomplished by setting up multiple iQvoc applications; concepts can be linked and referenced between the instances by using *matches* (cf. 5.2).
+
+The detailed steps and requirements for setting up iQvoc in different environments are explained [here](https://github.com/innoq/iqvoc/blob/master/README.md).
+
 ## 6. Quality Assurance
 iQvoc provides a test suite consisting of:
 
