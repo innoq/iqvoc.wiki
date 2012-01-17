@@ -1,7 +1,7 @@
 # Technical Concept
 This paper describes the goals, architecture and implementation of iQvoc - the web-based open source vocabulary management framework.
 
-## 1. Introduction & Goals
+## 1. Introduction
 iQvoc is a web-based vocabulary management framework which provides both an
 intuitive user interface and [Semantic Web](http://www.w3.org/2001/sw/)
 interoperability.
@@ -20,6 +20,17 @@ iQvoc provides comprehensive functionality for all aspects of managing such voca
 * publishing the vocabulary in the Semantic Web
 * easy customization according to users' needs
 * import of existing vocabularies from a SKOS representation
+
+### 1.1 Goals
+The goals for developing iQvoc were:
+
+1. Create an application that incorporates the features listed in chapter 1.
+2. Be able to use the complete application as an extendible framework.
+
+### 1.2 Target audience
+This document targets both decision makers and engineers who want to get insight into the architectural decisions we made
+to achieve the goals listed above. It describes the current status quo of iQvoc and therefore acts as a part of the project's
+technical documentation.
 
 ## 2. Constraints
 The only hard constraints for the (continuous) development of iQvoc were:
