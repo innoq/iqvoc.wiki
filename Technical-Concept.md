@@ -276,7 +276,7 @@ Because of iQvoc being a generic framework it can suffer from the typical proble
 * Convention or configuration?
 * How many configuration options are provided?
 
-The flexible configuration is definitely one of the most complex things in the iQvoc core. Configurable model associations make class definition code rather complex and hard to read. Additionally, model references all over become rather implicit.
+The flexible configuration described in 5.5.1 is definitely one of the most complex things in the iQvoc core. Configurable model associations make class definition code rather complex and hard to read. Additionally, model references all over become rather implicit.
 
 These things *could* be a potential risk for code maintainability.
 
