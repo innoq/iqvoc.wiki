@@ -186,6 +186,16 @@ iQvoc's user interface employs progressive enhancement by making use of jQuery, 
 * jit-rgraph
   used to visualize concept and label relations
 
+#### 5.3.3 Main components
+The main components are:
+
+* **Bundler** for dependency management
+* **Ruby on Rails** as web application framework
+* **ActiveRecord** as ORM
+* **capybara_webkit** as integration test DSL
+
+A detailed dependency graph can be found in the attachments. Please keep in mind that this can only be seen as a snapshot at the current point of time this document has been created or updated.
+
 ### 5.4 Modularization
 Strong use of modularization enables us to develop and maintain a full-featured core software whilst being able to extend it easily with new features or replace core logic. This chapter outlines some of the important modularization techniques we used.
 
@@ -308,3 +318,7 @@ Creating versioning logic and state machines is non-trivial and can lead to bugs
 #### 8.1 Standard SKOS diagram
 
 ![Standard SKOS class diagram](class_diagram_skos.png)
+
+#### 8.2 Dependency Graph
+
+![Dependency graph](depedency_graph.png)
