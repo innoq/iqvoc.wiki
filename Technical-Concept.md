@@ -82,25 +82,40 @@ Example: If one wants to extend iQvoc's standard SKOS concept relations, a new r
 [SKOS]: http://www.w3.org/2004/02/skos/
 
 ### 5.1 Goals
-The main goals we wanted to achieve by designing the architecture outlined in this main chapter were:
+
+#### 5.1.1 Retrospective
+In the beginning the primary goal whilst building iQvoc was to develop a thesaurus editor with certain features for one
+customer project - it is important to recall this as iQvoc is now much more. 
+
+The main goals at the beginning were:
+
+* **Publishing and editing of one specific thesaurus**<br>
+  The application should be able to let users collaborate in editing the managed thesaurus. An editing
+  workflow should offer simplified versioning of thesaurus terms and collaboration.
+* **Deep integration into the Semantic Web**<br>
+  Supporting [SKOS][] incorporates support for concept representations in different [RDF][] (Resource Description
+  Framework) formats. We wanted to be able to implement the various RDF views in a concise and DRY (Don't Repeat
+  Yourself) way. With that came the requirement to support the importing of standard SKOS data in different RDF
+  formats into an iQvoc instance.
+
+#### 5.1.2 Generalization
+
+While finishing the mentioned customer project and achieving the goals listed in the respective we got more requests 
+for implementing custom thesauri and vocabularies which lead us to the decision to generalize the architecture of iQvoc, 
+remove any customer- or project-specific components and restructure it as a hybrid of a standalone editing application 
+and a classic framework:
 
 * **iQvoc as a framework**<br>
   We wanted to be able to reuse a specific amount of code over and over again - the typical case of a framework.
-  Copying parts or the whole core logic were definitely not an option with respect to several thesauri and
-  vocabulary projects for customers. Vocabulary applications embedding iQvoc should still remain customizable.
-  Because of the inherent complexity of abstraction and generalization that comes with creating a software
-  framework, this goal was also the one on the list that had the biggest impact on our architectural design
-  decisions.
+  Copying parts or the whole core logic were definitelynot an option with respect to several thesauri and vocabulary
+  projects for customers. Vocabulary applications embedding iQvoc should still remain customizable. Because of the 
+  inherent complexity of abstraction and generalization that comes with creating a software framework, this goal was
+  also the one on the list that had the biggest impact on our architectural design decisions.
 * **iQvoc as a stand-alone application**<br>
   Apart from the need to reuse iQvoc as a framework for applications employing vendor-specific customizations,
   we wanted the software to be usable as a stand-alone application for cases that do not require modifications
   or extensions of core functionality. This may be also convenient for quick production or demo setups as
   well as sample instances.
-* **Deep integration into the Semantic Web**<br>
-  Supporting [SKOS] incorporates support for concept representations in different [RDF][] (Resource Description
-  Framework) formats. We wanted to be able to implement the various RDF views in a concise and DRY (Don't Repeat
-  Yourself) way. With that came the requirement to support the importing of standard SKOS data in different RDF
-  formats into an iQvoc instance.
 
 [RDF]: http://www.w3.org/RDF/
 
