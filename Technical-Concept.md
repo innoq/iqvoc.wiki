@@ -260,6 +260,9 @@ iQvoc is targeted on maintaining a single thesaurus in a single application. The
 
 The detailed steps and requirements for setting up iQvoc in different environments are explained [here](https://github.com/innoq/iqvoc/blob/master/README.md).
 
+### 5.10 Import
+Standard SKOS RDF data can be imported into an iQvoc application. To achieve that iQvoc employs a CLI based importer as well as a web frontend in the latest core version. Detailed instructions on how to use the import CLI can be found [here](https://github.com/innoq/iqvoc/wiki/Importing).
+
 ## 6. Quality Assurance
 iQvoc provides a test suite consisting of:
 
