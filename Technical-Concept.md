@@ -120,27 +120,43 @@ and a classic framework:
 
 [RDF]: http://www.w3.org/RDF/
 
-### 5.2 Diagrams
+### 5.2 Conceptual Domain Model
 
-#### 5.2.1 Class diagram
-Because of the many typed relations between models the diagram only shows a simplified schema of iQvoc's model classes.
+iQvoc's domain model is closely tailored to the [SKOS][] (Simple Know Organization System) standard. [SKOS][] provides a model to represent concept schemes like thesauri and vocabularies within the context of the Semantic
+Web.
+
+*Taken from the [SKOS Primer]:*
+
+> The fundamental element of the SKOS vocabulary is the concept. 
+> Concepts denote ideas or meanings that are the units of thought [Willpower Glossary] which underly the KOSs used
+> in a number of applications.  As such, concepts exist in the mind as abstract entities which are independent of 
+> the terms used to label them.
+
+As the text implies the *concept* is the central domain concept of a vocabulary whereas *labels* are used to name *concepts*. 
+
+*Concepts* can also have 
+
+* *relations* of many kinds to other *concepts*
+* different kinds of *notes* (like descriptions) which attach information
+* *matches*: references to *concepts* in other *concept schemes*
+* assignments to *collections* which can be used for grouping and/or organization.
+  *Collections* can contain both concepts as well as collections - thus concepts 
+  can be organized in a hierarchical way.
+
+For a detailed description of the SKOS model please cf. the [SKOS] standard reference. In the attachments you can find a detailed domain model for SKOS itself.
+
+Because of the many typed relations between models the domain model graphic only shows a simplified schema of iQvoc's model classes.
 
 ![Class diagram](class_diagram.png)
 
-**Explanatory notes**:
-
-* Matches are currently implemented as a 1..n association for concepts. A Match instance provides a string attribute that can point to another concept URI in the web.
-* Collections can contain both concepts as well as collections - thus concepts can be organized in a hierarchical way.
-
-#### 5.2.2 Standard SKOS diagram
-
-![Standard SKOS class diagram](class_diagram_skos.png)
-
-**Comparison to iQvoc's model schema**:
+**Comparison of iQvoc's model schema to standard SKOS**:
 
 * There is no thesaurus class. An iQvoc installation is self-contained and represents a thesaurus instance.
-  Multiple thesauri can be managed by installing multiple iQvoc instances. Connecting concepts can be done with *matches*.
+  Multiple thesauri can be managed by installing multiple iQvoc instances. Connecting concepts can be done 
+  with *matches*.
 * Concept groups and schemes can be implemented by using collections.
+
+[SKOS Primer]: http://www.w3.org/TR/2008/WD-skos-primer-20080221
 
 ### 5.3 Infrastructure
 As a web application, iQvoc consists of two separate layers of infrastructure; the server- and the client-side.
@@ -264,3 +280,9 @@ iQvoc features a full-fledged editing and publishing workflow for concepts based
 * Upon publication, the updated version replaces the public version
 
 Creating versioning logic and state machines is non-trivial and can lead to bugs. We tried to ensure the software contains as few bugs as possible in the integration of the editing workflow by extending the test suite covering these sections.
+
+### 8. Attachments
+
+#### 8.1 Standard SKOS diagram
+
+![Standard SKOS class diagram](class_diagram_skos.png)
