@@ -107,10 +107,11 @@ and a classic framework:
 
 * **iQvoc as a framework**<br>
   We wanted to be able to reuse a specific amount of code over and over again - the typical case of a framework.
-  Copying parts or the whole core logic were definitelynot an option with respect to several thesauri and vocabulary
-  projects for customers. Vocabulary applications embedding iQvoc should still remain customizable. Because of the 
-  inherent complexity of abstraction and generalization that comes with creating a software framework, this goal was
-  also the one on the list that had the biggest impact on our architectural design decisions.
+  Copying parts or the whole core logic were definitelynot an option with respect to several thesauri and
+  vocabulary projects for customers. Vocabulary applications embedding iQvoc should still remain customizable.
+  Because of the inherent complexity of abstraction and generalization that comes with creating a software
+  framework, this goal was also the one on the list that had the biggest impact on our architectural design
+  decisions.
 * **iQvoc as a stand-alone application**<br>
   Apart from the need to reuse iQvoc as a framework for applications employing vendor-specific customizations,
   we wanted the software to be usable as a stand-alone application for cases that do not require modifications
