@@ -323,4 +323,4 @@ Creating versioning logic and state machines is non-trivial and can lead to bugs
 
 #### 8.2 Dependency Graph
 
-![Dependency graph](depedency_graph.png)
+![Dependency graph](dependency_graph.png)
