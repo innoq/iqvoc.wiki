@@ -213,8 +213,11 @@ end
 
 This works because the constant `Iqvoc::Application` is only available when iQvoc is booted as a stand-alone Rails application.
 
-### 5.5 Configuration
-The core configuration is implemented as a standard Ruby module. Independent of the given iQvoc setup (stand-alone or engine, see 5.3.1) it is encouraged to leave the standard configuration module `lib/iqvoc.rb` as is. Default configuration options are implemented as standard module attributes and can be overwritten.
+### 5.5 APIs
+iQvoc provides several interfaces that allow the modification of core conventions.
+
+#### 5.5.1 Configuration
+The core configuration is implemented as a standard Ruby module and the most important part of the framework API. Independent of the given iQvoc setup (stand-alone or engine, see 5.3.1) it is encouraged to leave the standard configuration module `lib/iqvoc.rb` as is. Default configuration options are implemented as standard module attributes and can be overwritten.
 
 **Example**
 
@@ -223,6 +226,14 @@ The core configuration is implemented as a standard Ruby module. Independent of 
 require "iqvoc"
 Iqvoc::Concept.base_class_name = "Concept::MyNamespace::Base"
 ```
+
+The configuration module provides several hooks that can be used to configure classes to use for domain models and model relations. More information can be found in the [configuration source documentation](https://github.com/innoq/iqvoc/blob/master/lib/iqvoc.rb). rdoc documentation is not yet available at this point.
+
+#### 5.5.2 Assets
+iQvoc uses the Rails [asset pipeline feature](http://guides.rubyonrails.org/asset_pipeline.html) to organize and package its core images, stylesheets and JavaScript files. If iQvoc is being used as a framework it is important to pay respect to some defaults in order to inject custom assets while keeping the frameworks core assets intact. More information on using the core framework asset API is documented [here](https://github.com/innoq/iqvoc/wiki/iQvoc-as-a-Rails-Engine).
+
+#### 5.5.3 Internationalization
+iQvoc uses standard Rails I18n to translate UI strings and parts of the source code like model and attribute names. If iQvoc is being used as a framework and the configuration API is used to extend it with custom classes, these can be translated by using [standard Rails patterns](http://guides.rubyonrails.org/i18n.html#translations-for-active-record-models) in the application.
 
 ### 5.6 Dependency Management
 Dependencies are managed with [Bundler].
