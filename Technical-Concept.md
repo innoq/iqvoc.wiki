@@ -204,10 +204,12 @@ There are two ways the iQvoc core system can be used:
 
 In order to be able to run iQvoc as both a stand-alone application and a mountable engine, we had to use a small hack:
 
-    # lib/iqvoc.rb
-    unless Iqvoc.const_defined?(:Application)
-      require File.join(File.dirname(__FILE__), '../config/engine')
-    end
+```ruby
+# lib/iqvoc.rb
+unless Iqvoc.const_defined?(:Application)
+  require File.join(File.dirname(__FILE__), '../config/engine')
+end
+```
 
 This works because the constant `Iqvoc::Application` is only available when iQvoc is booted as a stand-alone Rails application.
 
@@ -216,9 +218,11 @@ The core configuration is implemented as a standard Ruby module. Independent of 
 
 **Example**
 
-    # config/initializers/iqvoc.rb
-    require "iqvoc"
-    Iqvoc::Concept.base_class_name = "Concept::MyNamespace::Base"
+```ruby
+# config/initializers/iqvoc.rb
+require "iqvoc"
+Iqvoc::Concept.base_class_name = "Concept::MyNamespace::Base"
+```
 
 ### 5.6 Dependency Management
 Dependencies are managed with [Bundler].
