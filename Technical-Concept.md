@@ -230,19 +230,19 @@ Dependencies are managed with [Bundler].
 [Bundler]: http://gembundler.com/
 
 ### 5.7 Software Configuration Management
-[Git] is used for revision control. The open source [code] is hosted on [GitHub].
+[git] is used for source code control. The open source [code] is hosted on [github].
 
-[Git]: http://gitscm.org/
-[GitHub]: http://github.com/
+[git]: http://gitscm.org/
+[github]: http://github.com/
 [code]: http://github.com/innoq/iqvoc
 
-### 5.8 Release
-Every release has its own Git tag according to the project's versioning guidelines referenced in 5.9. Every release is pushed to Rubygems as well so iQvoc can be installed via the standard Ruby package management system: `gem install iqvoc`.
-
-### 5.9 Versioning
+### 5.8 Versioning & Release
 iQvoc uses [Semantic Versioning][semver] in order to deliver a consistent and understandable versioning schema of the open source code.
 
+Every release has its own Git tag and gets pushed to [Rubygems] as well so iQvoc can be installed via the standard Ruby package management system when it shall be used as a framework: `gem install iqvoc`.
+
 [semver]: http://semver.org/ "Semantic Versioning"
+[Rubygems]: http://rubygems.org/
 
 ## 6. Quality Assurance
 iQvoc provides a test suite consisting of:
