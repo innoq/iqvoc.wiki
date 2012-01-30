@@ -6,6 +6,10 @@ gem 'iqvoc'
 
 All models, controllers, views and routes iQvoc brings are automatically available in your app.
 
+## ApplicationController
+
+At the moment your app can't have an `ApplicationController` because it would overwrite iQvoc's `ApplicationController`. Make sure to delete your `application_controller.rb` and inherit from a different base controller.
+
 ## Asset pipeline
 Probably your app comes with its own assets like CSS or JavaScript files. To properly use them in combination with iQvoc's core assets you have to structure your assets in a special manner to respect iQvoc's defaults; your asset directories have to look like this
 
