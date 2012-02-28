@@ -11,7 +11,8 @@ require 'iqvoc/adaptors/iqvoc'
 
 adaptor = Iqvoc::Adaptors::Iqvoc.new(:your_desired_name, "http://your-iqvoc-instance.company.net/")
 adaptor.search("foo")
-# => "{'http://your-iqvoc-instance.company.net/concepts/foo' => 'foo'}"
+# Returns raw JSON response
+# => "{'http://your-iqvoc-instance.company.net/concepts/foo': 'foo'}"
 ```
 
 ### GET /search.json
