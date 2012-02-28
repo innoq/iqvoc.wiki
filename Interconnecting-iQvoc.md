@@ -24,5 +24,5 @@ Search query. Should be URL-encoded.
 **qt** _required_<br>Query type. Sets the string matching used for searching.<br>
 Possible Values: `exact`, `contains`, `begins_with`, `ends_with`
 
-**l** _required_<br>Languages for labels. Multiple values can be ommitted comma-separated but must be URI-encoded.
+**l** _required_<br>Languages for labels. Multiple values can be ommitted comma-separated but must be URI-encoded.<br>
 Examples: `en`, `en%2Cde`
