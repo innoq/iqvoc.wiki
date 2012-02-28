@@ -27,3 +27,16 @@ Possible Values: `exact`, `contains`, `begins_with`, `ends_with`
 
 **l** _required_<br>Languages for labels. Multiple values can be ommitted comma-separated but must be URI-encoded.<br>
 Examples: `en`, `en%2Cde`
+
+#### Example Request
+
+**GET** `http://example-iqvoc.net/search.json?q=foo&qt=begins_with&l=en%2Cde`
+
+Returns a JSON hash with 2 unordered results with keys representing the concept URI and PrefLabels as values.
+
+```javascript
+{
+  "http://example-iqvoc.net/concepts/foo": "foo",
+  "http://example-iqvoc.net/concepts/foobar": "foobar"
+}
+```
