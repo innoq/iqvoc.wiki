@@ -32,7 +32,7 @@ Examples: `en`, `en%2Cde`
 
 **GET** `http://example-iqvoc.net/search.json?q=foo&qt=begins_with&l=en%2Cde`
 
-Returns a JSON hash with 2 unordered results with concept URIs as keys and PrefLabels as values.
+Returns a JSON structure with 2 unordered results with concept URIs as keys and PrefLabels as values.
 
 ```javascript
 {
