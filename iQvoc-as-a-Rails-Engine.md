@@ -6,6 +6,14 @@ gem 'iqvoc'
 
 All models, controllers, views and routes iQvoc brings are automatically available in your app.
 
+## Starting a new app
+
+To make it easier to bootstrap a new Rails app the embeds iQvoc we provide a Rails application template.
+
+You can generate a new Rails app and let the template execute the necessary modifications:
+
+    $ rails new iqvoc_foo -m https://raw.github.com/innoq/iqvoc/master/lib/generators/app/template.rb
+
 ## Application* Constants
 
 iQvoc defines `ApplicationController` and `ApplicationHelper` on the top level namespace. At the moment you can't redefine these in your app without running into problems. One option would be to use other names.
