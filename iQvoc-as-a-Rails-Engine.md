@@ -8,9 +8,9 @@ All models, controllers, views and routes iQvoc brings are automatically availab
 
 ## ApplicationController
 
-iQvoc defines an `ApplicationController` that you can overwrite in your app. The necessary core methods are mixed in into `ApplicationController` in engine mode.
+iQvoc defines an `ApplicationController` on the top level namespace. At the moment you can't redefine it in your app without running into problems. One option would be to use another name.
 
-Remember to remove `app/views/layouts/application.html.erb` as iQvoc brings its own application layout file. Or, you can roll your own.
+Also remember to remove `app/views/layouts/application.html.erb` as iQvoc brings its own application layout file. Or, you can roll your own.
 
 ## Asset pipeline
 Probably your app comes with its own assets like CSS or JavaScript files. To properly use them in combination with iQvoc's core assets you have to structure your assets in a special manner to respect iQvoc's defaults; your asset directories have to look like this
