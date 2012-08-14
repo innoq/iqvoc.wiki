@@ -10,6 +10,6 @@ For example, to import the default sample data (list of hobbies; [RDF/XML](https
 
 (those sample files also serve as an example of the expected format and structure)
 
-**Important**: Import data must be in N-Triples format. Use Tools like the [Raptor](http://librdf.org/raptor/) to convert your data into N-Triples:
+**Important**: Import data must be in N-Triples format. Use tools like the [Raptor](http://librdf.org/raptor/) to convert your data into N-Triples:
 
     rapper -i <InputFormat> -o ntriples <YourFile>
