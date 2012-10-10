@@ -8,7 +8,7 @@ All models, controllers, views and routes iQvoc brings are automatically availab
 
 ## Starting a new app
 
-To make it easier to bootstrap a new Rails app the embeds iQvoc we provide a Rails application template.
+To make it easier to bootstrap a new Rails app that embeds iQvoc we provide a Rails application template.
 
 You can generate a new Rails app and let the template execute the necessary modifications:
 
