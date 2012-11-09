@@ -33,7 +33,7 @@ Each enterprise has its own language, which represents the respective subject ma
 
 With this approach your existing data should already be interconnected internally. What is missing is the link to external data sets like Wikipedia, Geonames or domain-specific databases. Potential partners for interlinking data can be found in the <a href="http://ckan.net/group/lodcloud" target="_blank">Linked Data catalog</a>.
 
-Here, too, open source is a great asset: We use <a href="http://www4.wiwiss.fu-berlin.de/bizer/silk/" target="_blank">Silk</a> - "A Link Discovery Framework for the Web of Data" - to semi-automatically create these data links. One example of this is the current [Linked Environment Data](/de/themen/linked-data/led) project.
+Here, too, open source is a great asset: We use <a href="http://www4.wiwiss.fu-berlin.de/bizer/silk/" target="_blank">Silk</a> - "A Link Discovery Framework for the Web of Data" - to semi-automatically create these data links. One example of this is the current [[Linked Environment Data]] project.
 
 Become a part of the global Linked Data network and benefit from the improved visibility of your enterprise. Discover new clients and potential partners, and be discovered in the new world of the Semantic Web!
 
