@@ -1,4 +1,3 @@
-
 # Technical Concept
 This paper describes the goals, architecture and implementation of iQvoc - the web-based open source vocabulary management framework.
 
@@ -108,7 +107,7 @@ and a classic framework:
 
 * **iQvoc as a framework**<br>
   We wanted to be able to reuse a specific amount of code over and over again - the typical case of a framework.
-  Copying parts or the whole core logic were definitelynot an option with respect to several thesauri and
+  Copying parts or the whole core logic were definitely not an option with respect to several thesauri and
   vocabulary projects for customers. Vocabulary applications embedding iQvoc should still remain customizable.
   Because of the inherent complexity of abstraction and generalization that comes with creating a software
   framework, this goal was also the one on the list that had the biggest impact on our architectural design
@@ -162,9 +161,9 @@ Because of the many typed relations between models the domain model graphic only
 ### 5.3 Infrastructure
 
 #### 5.3.1 Server-side
-On the server-side iQvoc is based on Ruby on Rails 3 - it is compatible with a variety of SQL databases. Due to its relational database schema it is not compatible with NoSQL databases or key-value stores.
+On the server-side iQvoc is based on Ruby on Rails 3 - it is compatible with a variety of SQL databases. Due to its relational database schema it is not compatible with non-relational databases such as graph-, document- or key-value stores.
 
-The model layer is implemented using Rails's ActiveRecord ORM. Many model classes make heavy use of Single Table Inheritance (STI). E.g. the different kinds of *notes* a concept can have are stored in the table *notes*. Some standard note types are: *Definitions*, *Change notes* and *Editorial notes*. Lots of the given classes share all of the attributes and don't employ big amounts of custom logic so STI comes up as a suitable pattern.
+The model layer is implemented using Rails' ActiveRecord ORM. Many model classes make heavy use of Single Table Inheritance (STI). E.g. the different kinds of a concept's *notes* are stored in the table *notes*. Some standard note types are: *Definitions*, *Change notes* and *Editorial notes*. Lots of the given classes share all of the attributes and don't employ significant amounts of custom logic so STI comes up as a suitable pattern.
 
 As an authentication library we chose Authlogic because of its unintrusive approach. Authorization is implemented using the [CanCan] library.
 
@@ -194,8 +193,7 @@ The main components are:
 * [Ruby on Rails](http://rubyonrails.org/) as web application framework
 * [ActiveRecord](http://api.rubyonrails.org/classes/ActiveRecord/Base.html) as ORM
 * [IqRdf] as RDF serializer
-* [capybara_webkit](https://github.com/thoughtbot/capybara-webkit) as integration test DSL with headless
-  browsing driver
+* [capybara_webkit](https://github.com/thoughtbot/capybara-webkit) as integration test DSL with headless browsing driver
 
 A detailed dependency graph can be found in the attachments. Please keep in mind that this can only be seen as a snapshot at the current point of time this document has been created or updated.
 
@@ -208,7 +206,7 @@ Rails 2.3 introduced a very powerful new feature called "Rails Engines". By usin
 There are two ways the iQvoc core system can be used:
 
 * **Stand-alone**<br>
-   The iQvoc source code can be cloned in order to set up a vocabulary instance.
+  The iQvoc source code can be cloned in order to set up a vocabulary instance.
 * **As an engine**<br>
   If a vocabulary requires deeper customizations and/or extensions,
   iQvoc can be mounted into a separate vocabulary application.
@@ -236,8 +234,8 @@ The core configuration is implemented as a standard Ruby module and the most imp
 
 ```ruby
 # config/initializers/iqvoc.rb
-require "iqvoc"
-Iqvoc::Concept.base_class_name = "Concept::MyNamespace::Base"
+require 'iqvoc'
+Iqvoc::Concept.base_class_name = 'Concept::MyNamespace::Base'
 ```
 
 The configuration module provides several hooks that can be used to configure classes to use for domain models and model relations. More information can be found in the [configuration source documentation](https://github.com/innoq/iqvoc/blob/master/lib/iqvoc.rb). rdoc documentation is not yet available at this point.
@@ -269,12 +267,12 @@ Every release has its own Git tag and gets pushed to [Rubygems] as well so iQvoc
 [Rubygems]: http://rubygems.org/
 
 ### 5.9 Setup
-iQvoc is targeted on maintaining a single thesaurus in a single application. The application is not multi-client-capable in the meaning of managing multiple thesauri within one application though this requirement can be accomplished by setting up multiple iQvoc applications; concepts can be linked and referenced between the instances by using *matches* (cf. 5.2).
+iQvoc is targeted on maintaining a single thesaurus in a single application. The application is not multi-tenant-capable in the meaning of managing multiple thesauri within one application though this requirement can be accomplished by setting up multiple iQvoc applications; concepts can be linked and referenced between the instances by using *matches* (cf. 5.2).
 
 The detailed steps and requirements for setting up iQvoc in different environments are explained [here](https://github.com/innoq/iqvoc/blob/master/README.md).
 
 ### 5.10 Import
-Standard SKOS RDF data can be imported into an iQvoc application. To achieve that iQvoc employs a CLI based importer as well as a web frontend in the latest core version. Detailed instructions on how to use the import CLI can be found [here](https://github.com/innoq/iqvoc/wiki/Importing).
+Standard SKOS RDF data can be imported into an iQvoc application. To achieve this iQvoc employs a CLI based importer as well as a web frontend in the latest core version. Detailed instructions on how to use the import CLI can be found [here](https://github.com/innoq/iqvoc/wiki/Importing).
 
 ## 6. Quality Assurance
 iQvoc provides a test suite consisting of:
@@ -304,14 +302,10 @@ These things *could* be a potential risk for code maintainability.
 ### 7.2 Editing Workflow
 iQvoc features a full-fledged editing and publishing workflow for concepts based on roles and permissions. As described in chapter 5.2.1 we use [CanCan] to define permissions for roles. We chose a very pragmatic approach for roles: Each user can have one role, the role is stored hardcoded in the user record. The permissions are defined with a DSL that [CanCan] provides in a so-called ability file.
 
-* When viewing an individual concept or label, editors can choose to edit the
-  respective entry by creating a new version - alternatively, new entries can
-  be created via the user's dashboard
-* Creating a new version creates a private revision and locks the entry,
-  preventing concurrent edits by other users
+* When viewing an individual concept or label, editors can choose to edit the respective entry by creating a new version - alternatively, new entries can be created via the user's dashboard
+* Creating a new version creates a private revision and locks the entry, preventing concurrent edits by other users
 * After editing an entry, the editor can propose the changes for publication
-* Proposed changes appear in publishers' dashboard where they can be reviewed
-  and publication can be approved
+* Proposed changes appear in the publishers' dashboard where they can be reviewed and publication can be approved
 * Upon publication, the updated version replaces the public version
 
 Creating versioning logic and state machines is non-trivial and can lead to bugs. We tried to ensure the software contains as few bugs as possible in the integration of the editing workflow by extending the test suite covering these sections.
