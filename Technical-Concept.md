@@ -1,3 +1,4 @@
+
 # Technical Concept
 This paper describes the goals, architecture and implementation of iQvoc - the web-based open source vocabulary management framework.
 
@@ -39,7 +40,7 @@ The only hard constraints for the (continuous) development of iQvoc were:
 * Deployable in Apache Tomcat >= 6.0
 * Using a relational Oracle database
 
-These constraints largely originate from the projects iQvoc is being used in by a specific customer.
+These constraints largely originate from the projects iQvoc is being used in by a specific customer. However, iQvoc is not limited to the JVM as a runtime environment and allows different relational storage backends.
 
 ## 3. Context
 iQvoc is actively being developed by innoQ Deutschland GmbH and is being employed in a variety of diverse projects.
@@ -51,7 +52,7 @@ At the moment iQvoc is actively being used by several projects. The German Feder
 ## 4. History & Approach
 This chapter describes the history of iQvoc and its iterative development into a generic framework.
 
-When first building iQvoc, there was a tiny amount of technical constraints we had to respect - these are outlined in chapter 2. Based on our expertise with Ruby and Rails we chose Ruby on Rails as the framework. JRuby allowed us to develop the application in our environment of choice whilst paying respect to the production environment (listed in chapter 2).
+iQvoc started as a research project to evaluate the conceptual challenges and technological possibilities of publishing linked data using a state of the art web application framework. Based on our expertise with Ruby and Rails and the initial lack of technical constraints we chose Ruby on Rails as the framework, thereby allowing ourselves to later choose a different production runtime environment and persistence layer to meet the eventually emerging requirements in this regard. In practise, JRuby allowed us to develop the application in our environment of choice whilst paying respect to the production environment (listed in chapter 2).
 
 Version 1.0 was closely tailored to the requirements of UMTHES (Umweltthesaurus). In fact the UMTHES system was a single application strongly lacking generalization and modularization - at this point it was impossible to reuse generic logic and components for other vocabulary implementations in a practical manner.
 
@@ -85,7 +86,7 @@ Example: If one wants to extend iQvoc's standard SKOS concept relations, a new r
 
 #### 5.1.1 Retrospective
 In the beginning the primary goal whilst building iQvoc was to develop a thesaurus editor with certain features for one
-customer project - it is important to recall this as iQvoc is now much more. 
+customer project - it is important to recall this as iQvoc is now much more.
 
 The main goals at the beginning were:
 
@@ -100,9 +101,9 @@ The main goals at the beginning were:
 
 #### 5.1.2 Generalization
 
-While finishing the mentioned customer project and achieving the goals listed in the respective we got more requests 
-for implementing custom thesauri and vocabularies which lead us to the decision to generalize the architecture of iQvoc, 
-remove any customer- or project-specific components and restructure it as a hybrid of a standalone editing application 
+While finishing the mentioned customer project and achieving the goals listed in the respective we got more requests
+for implementing custom thesauri and vocabularies which lead us to the decision to generalize the architecture of iQvoc,
+remove any customer- or project-specific components and restructure it as a hybrid of a standalone editing application
 and a classic framework:
 
 * **iQvoc as a framework**<br>
@@ -127,20 +128,20 @@ Web.
 
 *Taken from the [SKOS Primer]:*
 
-> The fundamental element of the SKOS vocabulary is the concept. 
+> The fundamental element of the SKOS vocabulary is the concept.
 > Concepts denote ideas or meanings that are the units of thought [Willpower Glossary] which underly the KOSs used
-> in a number of applications.  As such, concepts exist in the mind as abstract entities which are independent of 
+> in a number of applications.  As such, concepts exist in the mind as abstract entities which are independent of
 > the terms used to label them.
 
-As the text implies the *concept* is the central domain concept of a vocabulary whereas *labels* are used to name *concepts*. 
+As the text implies the *concept* is the central domain concept of a vocabulary whereas *labels* are used to name *concepts*.
 
-*Concepts* can also have 
+*Concepts* can also have
 
 * *relations* of many kinds to other *concepts*
 * different kinds of *notes* (like descriptions) which attach information
 * *matches*: references to *concepts* in other *concept schemes*
 * assignments to *collections* which can be used for grouping and/or organization.
-  *Collections* can contain both concepts as well as collections - thus concepts 
+  *Collections* can contain both concepts as well as collections - thus concepts
   can be organized in a hierarchical way.
 
 For a detailed description of the SKOS model please cf. the [SKOS] standard reference. In the attachments you can find a detailed domain model for SKOS itself.
@@ -152,7 +153,7 @@ Because of the many typed relations between models the domain model graphic only
 **Comparison of iQvoc's model schema to standard SKOS**:
 
 * There is no thesaurus class. An iQvoc installation is self-contained and represents a thesaurus instance.
-  Multiple thesauri can be managed by installing multiple iQvoc instances. Connecting concepts can be done 
+  Multiple thesauri can be managed by installing multiple iQvoc instances. Connecting concepts can be done
   with *matches*.
 * Concept groups and schemes can be implemented by using collections.
 
