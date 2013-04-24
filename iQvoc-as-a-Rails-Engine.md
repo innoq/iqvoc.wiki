@@ -16,7 +16,7 @@ You can generate a new Rails app and let the template execute the necessary modi
 
 ## Application* Constants
 
-iQvoc defines `ApplicationController` and `ApplicationHelper` on the top level namespace. At the moment you can't redefine these in your app without running into problems. One option would be to use other names.
+iQvoc defines `ApplicationController` and `ApplicationHelper` in the top-level namespace. At the moment you can't redefine these in your app without running into problems. One option would be to use other names.
 
 Also remember to remove `app/views/layouts/application.html.erb` as iQvoc brings its own application layout file. Or, you can roll your own.
 
