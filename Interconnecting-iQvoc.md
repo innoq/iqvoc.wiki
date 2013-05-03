@@ -3,7 +3,7 @@ iQvoc provides adaptors in order to make interconnecting several instances of iQ
 ## Remote Search
 Find concept URIs in another instance of iQvoc based on an ommitted label value.
 
-*Remarks*
+**Attention**
 
 Please note that this feature is still WIP and can only be found in the adaptors-branch, which is stale at the moment.
 
