@@ -1,11 +1,9 @@
 ## Why are there three different language settings?
 
-By default, the instance configuration comprises the following settings:
+For some thesauri, it makes sense to distinguish primary and secondary languages - e.g. if preferred labels should always be in English while other languages are allowed for alternative labels. Similarly, the selection of label languages does not necessarily apply to notes.
 
-* `available_languages`
-* `languages.pref_labeling`
-* `languages.further_labelings.Labeling::SKOS::AltLabel`
+Thus iQvoc's instance configuration distinguishes the following settings:
 
-For some thesauri, it makes sense to distinguish primary and secondary languages - e.g. if preferred labels should always be in English, while other languages are allowed for alternative labels.
-
-[TBD]
+* selectable languages for preferred labels (`languages.pref_labeling`)
+* selectable languages for alternative labels (`languages.further_labelings.Labeling::SKOS::AltLabel` by default)
+* selectable languages for notes (`languages.notes`)
