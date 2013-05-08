@@ -15,6 +15,8 @@ You can generate a new Rails app and let the template execute the necessary modi
     $ curl -O https://raw.github.com/innoq/iqvoc/master/lib/generators/app/template.rb
     $ rails new my_iqvoc_app -m template.rb
 
+See https://github.com/FND/iqvoc_custom_sample for a simplistic example of a customized iQvoc application.
+
 ## Application* Constants
 
 iQvoc defines `ApplicationController` and `ApplicationHelper` in the top-level namespace. At the moment you can't redefine these in your app without running into problems. One option would be to use other names.
