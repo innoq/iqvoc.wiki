@@ -1,3 +1,5 @@
+The preferred use of iQvoc is plugging it into a Rails app. There are lots of configuration options available that allow the extension of core functionality.
+
 To use iQvoc as a Rails Engine simply include the following into your `Gemfile`
 
 ```ruby
