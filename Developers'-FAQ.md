@@ -13,7 +13,7 @@ Note that the selection of primary (i.e. pref. label) languages determines the a
 The first value in pref_labeling_languages also determines the default UI localization when calling unlocalized URIs.
 
 
-## How to extend the concept user interface?
+## How to extend the concept user interface? (in progress)
 
 In case you use iQvoc as a Framework you will come to the point, where you extend iQvoc with your own model classes. That will lead you to add new user interface elements to the default show view of your concept. 
 This text will guide you through the basic principles of extending the user interface. 
