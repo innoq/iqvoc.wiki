@@ -8,9 +8,7 @@ Thus iQvoc's instance configuration distinguishes the following settings:
 * selectable languages for alternative labels (`languages.further_labelings.Labeling::SKOS::AltLabel` by default)
 * selectable languages for notes (`languages.notes`)
 
-Note that the selection of primary (i.e. pref. label) languages determines the available interface languages and is used for routing in the locale part of the URI.
-
-The first value in pref_labeling_languages also determines the default UI localization when calling unlocalized URIs.
+Note that the selection of primary (i.e. pref. label) languages determines the available interface languages and is used for routing in the locale part of the URI. Unlocalized URIs (e.g. `/search`) are redirected to the first entry's language (e.g. `/en/search`).
 
 
 ## How to extend the concept user interface? (in progress)
