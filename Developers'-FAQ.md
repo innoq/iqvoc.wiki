@@ -13,10 +13,10 @@ Note that the selection of primary (i.e. pref. label) languages determines the a
 
 ## How to extend the concept user interface? (in progress)
 
-In case you use iQvoc as a Framework you will come to the point, where you extend iQvoc with your own model classes. That will lead you to add new user interface elements to the default show view of your concept. 
-This text will guide you through the basic principles of extending the user interface. 
+In case you use iQvoc as a framework you will come to the point, where you extend iQvoc with your own model classes. That will lead you to add new user interface elements to the default show view of your concept.
+This text will guide you through the basic principles of extending the user interface.
 
-Let's start with an Example. Let's say you have some event data you want to manage with iQvoc. Each event has a beginning and an ending. If you want to build that with iQvoc, you create a Concept::Event class, which inherits from Concept::SKOS::Base. Afterwards you probably create TemporalEntity class, which inherits from ActiveRecord::Base. You maybe end up with something like.
+Let's start with an example. Let's say you have some event data you want to manage with iQvoc. Each event has a beginning and an ending. If you want to build that with iQvoc, you create a `Concept::Event` class which inherits from `Concept::SKOS::Base`. In addition, a `TemporalEntity` class might be used to keep track of the respective time interval. You maybe end up with something like this:
 
 ```ruby
 class Concept::Event < Concept::SKOS::Base
@@ -26,13 +26,15 @@ end
 
 ```ruby
 class TemporalEntity < ActiveRecord::Base
-	belongs_to :event, :class_name => 'Concept::Event'
+  belongs_to :event, :class_name => 'Concept::Event'
 
   def self.partial_name(obj)
-  	'partials/temporal_entity/base'
+    'partials/temporal_entity/base'
   end
 end
+```
 
+```ruby
 class CreateTemporalEntities < ActiveRecord::Migration
   def up
     create_table :temporal_entities do |t|
@@ -49,7 +51,7 @@ class CreateTemporalEntities < ActiveRecord::Migration
 end
 ```
 
-The TemporalEntity class has two attributes beginning and ending for saving the time interval. TemporalEntity model has a belongs_to relationship with Concept::Event. In iQvoc every model knows it's show partial by convention. It is stored as a simple path string in the partial_name class method. In case of Concept::Event, we inherit that method, but for TemporalEntity, we have to declare it. The root of the paths is the partials folder, which is located in the views folder. Last but not least we have to create our partial. At this point we have setup our basic structure, what we want to do now, is to add the time interval to our show concept view.
+The TemporalEntity class has two attributes, `beginning` and `ending`, for saving the time interval. The `TemporalEntity` model has a `belongs_to` relationship with `Concept::Event`. In iQvoc every model knows its show partial by convention; it is stored as a simple path string in the partial_name class method. With `Concept::Event` we inherit that method, but for `TemporalEntity` we have to declare it. The root of the paths is the partials folder, which is located in the views folder. Last but not least we have to create our partial. At this point we have setup our basic structure, what we want to do now, is to add the time interval to our show concept view.
 
 Before we start with the necessary steps, let's have deeper look at how partials will be rendered.
 
