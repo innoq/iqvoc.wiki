@@ -1,4 +1,4 @@
-iQvoc supports importing SKOS vocabularies out of the box. You can choose between a rake-based CLI import and a web based import in the latest core version.
+iQvoc supports importing SKOS vocabularies out of the box, either on the command line or directly via the  web interface (Dashboard > Import).
 
 To use the CLI importer:
 
