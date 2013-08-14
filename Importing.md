@@ -1,4 +1,4 @@
-iQvoc supports importing SKOS vocabularies out of the box, either on the command line or directly via the  web interface (Dashboard > Import).
+iQvoc supports importing SKOS vocabularies out of the box, either on the command line or directly via the  web interface (Dashboard > Import - requires administrator role).
 
 To use the CLI importer:
 
