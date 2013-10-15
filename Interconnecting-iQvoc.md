@@ -17,3 +17,4 @@ remote = IqvocSearchAdaptor.new("http://your-iqvoc-instance.company.net/")
 remote.search("foo", {})
 
 # Returns a collection of `SearchResult` instances
+```
