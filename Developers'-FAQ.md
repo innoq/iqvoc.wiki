@@ -1,6 +1,6 @@
 ## Why are there three different language settings?
 
-For some thesauri, it makes sense to distinguish primary and secondary languages - e.g. if preferred labels should always be in English while other languages are allowed for alternative labels. Similarly, the selection of label languages does not necessarily apply to notes.
+For some thesauri, it makes sense to distinguish primary and secondary langguages - e.g. if preferred labels should always be in English while other languages are allowed for alternative labels. Similarly, the selection of label languages does not necessarily apply to notes.
 
 Thus iQvoc's instance configuration distinguishes the following settings:
 
@@ -11,7 +11,18 @@ Thus iQvoc's instance configuration distinguishes the following settings:
 Note that the selection of primary (i.e. pref. label) languages determines the available interface languages and is used for routing in the locale part of the URI. Unlocalized URIs (e.g. `/search`) are redirected to the first entry's language (e.g. `/en/search`).
 
 
+## How does instance configuration work?
+
+[TODO: extract to separate page]
+
+The instance configuration UI is generated from `Iqvoc.config`, which provides a list of key-value pairs. Supported values types are booleans, strings and numbers as well as lists of such primitives. In the UI, lists are represented as CSV-style strings.
+
+Settings are created programmatically via the `register_setting[s]` method(s). Each setting requires a default value to be set, which determines the respective type during (de)serialization.
+
+
 ## How to extend the concept user interface? (in progress)
+
+[TODO: extract to separate page]
 
 In case you use iQvoc as a framework you will come to the point, where you extend iQvoc with your own model classes. That will lead you to add new user interface elements to the default show view of your concept.
 This text will guide you through the basic principles of extending the user interface.
