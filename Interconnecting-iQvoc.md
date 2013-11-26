@@ -1,4 +1,4 @@
-Starting with 4.2.0, iQvoc offers federated access to other remote
+Starting with 4.3.0, iQvoc offers federated access to other remote
 iQvoc-based endpoints.
 
 In order to search in remote iQvoc instances you need to configure their URIs.
