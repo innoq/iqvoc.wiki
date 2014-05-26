@@ -15,5 +15,5 @@ iQvoc supports exporting RDF data as Turtle (.ttl), N-Triples (.nt) and RDF/XML
 your export. You can find your database dump in `public/export`.
 
 **Note**: [Import data](Importing) must be in N-Triples format. Export your data
-**in N-Triples or use tools like the [Raptor](http://librdf.org/raptor/) to
+in N-Triples or use tools like the [Raptor](http://librdf.org/raptor/) to
 **convert your data.
