@@ -8,7 +8,7 @@ To use the CLI exporter:
 For example, to export your current iQvoc database as N-Triples execute the
 following command from the repository's root directory:
 
-    rake iqvoc:export TYPE=nt NAMESPACE='http://hobbies.com#'
+    rake iqvoc:export TYPE=nt NAMESPACE='http://hobbies.com/'
 
 iQvoc supports exporting RDF data as Turtle (.ttl), N-Triples (.nt) and RDF/XML
 (.xml) serialisation. Please use their associated file extensions to request
