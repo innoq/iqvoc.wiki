@@ -14,7 +14,7 @@ To make it easier to bootstrap a new Rails app that embeds iQvoc we provide a Ra
 
 You can generate a new Rails app and let the template execute the necessary modifications:
 
-    $ curl -O https://raw.github.com/innoq/iqvoc/master/lib/generators/app/template.rb
+    $ wget https://raw.github.com/innoq/iqvoc/master/lib/generators/app/template.rb
     $ rails new my_iqvoc_app -m template.rb
 
 See https://github.com/FND/iqvoc_custom_sample for a simplistic example of a customized iQvoc application.
