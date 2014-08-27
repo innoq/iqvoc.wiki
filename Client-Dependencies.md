@@ -7,8 +7,7 @@ iQvoc relies on the following third-party components on the client-side:
   * Autocomplete
   * Datepicker (plus customized locale settings in `jquery-ui.datepicker-de.js`)
 
-* jQuery Treeview (extensively customized)
-  (MIT, http://bassistance.de/jquery-plugins/jquery-plugin-treeview/)
+* jqTree (Apache, https://github.com/mbraak/jqTree/)
 
 * JavaScript InfoVis Toolkit (BSD, http://thejit.org)
   * RGraph
@@ -16,6 +15,7 @@ iQvoc relies on the following third-party components on the client-side:
 * Remy Sharp's `localStorage` polyfill
   (MIT, https://github.com/remy/polyfills/blob/master/Storage.js)
 
+* URI.js (MIT, https://github.com/medialize/URI.js)
 
 jQuery UI upgrade procedure
 ---------------------------
