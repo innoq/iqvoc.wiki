@@ -1,8 +1,10 @@
 __iQvoc__
 * [[Home]]
+* [[Getting-Started]]
 * [[Architecture]]
 * [[Importing]]
 * [[Exporting]]
+* [[Interconnecting-iQvoc]]
 * [[FAQ]]
 
 __Developer__
