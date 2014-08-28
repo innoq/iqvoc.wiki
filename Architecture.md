@@ -1,5 +1,3 @@
-# Architecture
-
 Introduction and Goals
 ======================
 
@@ -80,32 +78,6 @@ external references (matches).
 
 Concepts can be arranged in hierarchies as well as grouped in collections.
 
-Class Diagram
--------------
-
-                                          n .. 1
-      +-----------------------------------------------------------------------------+
-      v                                                                             v
-    +------------+   n .. 1   +--------------+   n .. m   +----------+   n .. m   +--------------+
-    |    Note    | <--------> |              | <--------> | Labeling | <--------> |    Label     |
-    +------------+            |              |            +----------+            +--------------+
-                              |              |                                      ^          ^
-                              |   Concept    |                                      +----------+
-                              |              |                                        relation
-    +------------+   n .. m   |              |   1 .. n   +----------+
-    | Collection | <--------> |              | <--------> |  Match   |
-    +------------+            +--------------+            +----------+
-      ^        ^                ^          ^
-      +--------+                +----------+
-        n .. m                    relation
-
-(generated with [graph-easy](http://bloodgate.com/perl/graph/manual/) from
-[[Class Diagram]])
-
-Note that this diagram only provides a high-level overview; for each class
-presented here there are sub-classes implementing specific behavior.
-
-
 Components
 ==========
 
@@ -117,20 +89,9 @@ Client-side
 -----------
 
 iQvoc's user interface employs progressive enhancement, providing a variety of
-JavaScript widgets to simplify navigation and data entry:
+JavaScript widgets to simplify navigation and data entry.
 
-* treeview
-  provides a dynamic tree navigation of hierarchical constructs
-* datepicker
-  simplifies entry of dates
-* autocomplete
-  provides in-place suggestions when entering references
-* jit-rgraph
-  used to visualize concept and label relations
-
-See
-[client dependencies](https://github.com/innoq/iqvoc/blob/master/docs/client_dependencies.md)
-for a complete list of third-party dependencies.
+See [[Client-Dependencies]] for a complete list of third-party dependencies.
 
 Configuration
 -------------
@@ -185,9 +146,3 @@ Deployment
 ==========
 
 [any number of possibilities; it's just a framework]
-
-
-Glossary
-========
-
-[redundant?]
