@@ -59,9 +59,9 @@ Representations
 ---------------
 
 * HTML
-* RDF/XML
+* [RDF/XML](http://www.w3.org/TR/rdf-syntax-grammar/)
+* [N-Triples](http://www.w3.org/TR/n-triples/)
 * [Turtle](http://www.w3.org/TeamSubmission/turtle/ "Terse RDF Triple Language")
-
 
 Models
 ======
