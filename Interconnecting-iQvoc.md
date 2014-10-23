@@ -42,10 +42,10 @@ concept currently have to be published before you can assign mapping properties.
 :fishing skos:narrowMatch <http://iqvoc.instance2/conpetition_hobbies>.
 ```
 
-### Reverse Match
+### Reverse Matches
 
 iQvoc is able to automatically create reverse mapping relations (backlinks) if
-you link to other iQvoc instances. The remote iQvoc instance tries to find a
+you link to things in other iQvoc instances. The remote iQvoc instance tries to find a
 reverse mapping property by the given match class. Currently the following
 match classes are supported:
 
