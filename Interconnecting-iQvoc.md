@@ -55,7 +55,7 @@ match classes are supported:
 | ExactMatch       | ExactMatch               |
 | RelatedMatch     | RelatedMatch             |
 | BroaderMatch     | NarrowerMatch            |
-| NarrowerMatch    | NarrowerMatch            |
+| NarrowerMatch    | BroaderMatch             |
 
 
 Let's take a look back to our example. Accourding to SKOS semantics, it's possible to infer that `competition hobbies`
