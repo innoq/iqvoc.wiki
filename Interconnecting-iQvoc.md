@@ -107,6 +107,7 @@ following status codes:
 | 403         | in_processing     | Target concept is in draft mode.                       |
 | 404         | resource_not_found| Requested concept could not be found                   |
 | 408         | timeout_error     | Server timed out waiting for the request               |
+| 409         | mapping_exists    | Concept mapping already exist                          |
 | 500         | server_error      | An internal error occured                              |
 | 503         | connection_failed | Server is (currently) unavailable                      |
 
