@@ -13,7 +13,8 @@ All models, controllers, views and routes iQvoc brings are automatically availab
 To make it easier to bootstrap a new Rails app that embeds iQvoc we provide a Rails application template.
 
 You can generate a new Rails app and let the template execute the necessary modifications:
-*Note:* The app folder has to start with `iqvoc_`, otherwise you have to manually fix generated namespace constants.
+
+**Note:** The application name has to start with `iqvoc_`, otherwise you have to manually fix generated namespace constants.
 
     $ wget https://raw.github.com/innoq/iqvoc/master/lib/generators/app/template.rb
     $ rails new iqvoc_foobar -m template.rb
