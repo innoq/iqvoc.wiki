@@ -47,7 +47,7 @@ app/assets/
     `-- manifest.css
 ```
 
-Your top-level `manifest.[js|css]` files should contain some defaults in order to load iQvoc's core assets. As an example, we show the expected contents for JavaScript assets. The same pattern must be applied to your CSS asset manifest.
+Your top-level `manifest.[js|css]` files should contain some defaults in order to load iQvoc's core assets. As an example, we show the expected contents for JavaScript assets. The same pattern must be applied to your SCSS asset manifest.
 
 *app/assets/javascripts/manifest.js*
 ```
@@ -64,4 +64,4 @@ Your top-level `manifest.[js|css]` files should contain some defaults in order t
 //= require your_app_name/bar
 ```
 
-By suiting to this structure we are able to provide a sane and concise integration of both iQvoc's core assets as well as your  custom assets within Rails 3.1 standards.
+By suiting to this structure we are able to provide a sane and concise integration of both iQvoc's core assets as well as your custom assets within Rails standards.
