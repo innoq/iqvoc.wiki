@@ -43,6 +43,21 @@ The dialog is rather self understanding, some notes:
 * Reminder: give a date in the future and this concept will be listed in the dashboard even after it has been published.
 * Expired at: once a concept has been published it cannot been deleted, as it may be referenced somewhere in the open world. Set an expiration date instead ("best before").
 * Labels: the must be not more than one preferred label in each supported language. (XL: select XL-Labels instead of typing the literal form here).
+* Definitions and various kind of notes: "Add" opens a set of two fields: one text field and a language selection. Add as many as you like.
+* Relations and Matches - we come to this later.
+
+Click on save so far.
+
+In the following dialog you find version information and valid options. 
+* "Publish" is disabled, as you are Emma the editorial now. 
+* "Check Consistency" will try to detect logical mistakes (which is impossible in this state of work)
+* "Start Editing" continue editing this concept version.
+
+@robert - wo ist das entsperren?
+
+
+
+
 
 
 # Editing a Concept
