@@ -55,12 +55,31 @@ In the following dialog you find version information and valid options.
 
 @robert - wo ist das entsperren?
 
+Before we continue editing we examine the appearance of the new concept in the dashboard (click Dashboard in the menu bar).
 
-
-
+@robert: Das Concept hat kein locked by
 
 
 # Editing a Concept
+
+Next thing to do is moving this concept to some place in the hierarchy. Looking at the current hierarchy of the Hobbies thesaurus, we cannot find a place, so we decide to create a new top concept "serious hobbies". Do so as before, but select Top Term in the Relations Group.
+
+Now look at the hierarchy again. Select "Draft" on the right which will show you the work in progress.
+
+Now you find "serious hobbies" as an unpublished (greyed) new top term.
+
+The additional symbols of the draft mode are:
+* cross - move this concept to a different place in the hierarchy
+* lock - indicates the concept has been locked by some editor
+
+@robert: hier erscheint das neue Concept als locked
+
+* magnifier: quick concept view pops up
+
+@robert: hier sehe ich "editorial team" gar nicht, da kein parent und kein top term. Ich hätte "editorial team" aber gerne dort hin geschoben. Wir haben da schon mal Lösungen dikutiert, ich dachte an eine Art ClipBoard am Rand, in dem alle verwaisten Konzepte zu sehen sind.
+
+
+
 
 
 # Options of the Editor
