@@ -103,17 +103,34 @@ Below the version info you have two new options:
 
 Now we go back to the hierarchy (Concepts in the menu bar) in draft mode, and we will find editorial team as a child node of serious hobbies.
 
+# Options of the Reader
 
+Logout and log in again as Robert (reader@example.org). You will arrive in the dashboard. It will pretty much look the same as for the editor, but the options on the right are grayed, you cannot create concepts or collections.
 
+When you click on editorial team in the concept list, ...
 
+@robert: warum keine permission?
 
+Hierarchy:
 
+@robert: warum kein draft?
 
+Search:
 
+@robert: warum kann er editorial team nicht finden?
 
-
-
-# Options of the Editor
-
+Robert should be able to leave a comment, but this has not been implemented yet.
 
 # Options of the Publisher
+
+Logout and log in again as Pete (publisher@example.org).
+
+In the dashboard ...
+
+@robert: send to review nicht in der State Spalte aufgeführt.
+
+In the concept dialog ...
+
+@robert: kein publish?
+
+# 
