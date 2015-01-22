@@ -66,17 +66,48 @@ Next thing to do is moving this concept to some place in the hierarchy. Looking 
 
 Now look at the hierarchy again. Select "Draft" on the right which will show you the work in progress.
 
-Now you find "serious hobbies" as an unpublished (greyed) new top term.
-
 The additional symbols of the draft mode are:
-* cross - move this concept to a different place in the hierarchy
-* lock - indicates the concept has been locked by some editor
+* cross - move this concept to a different place in the hierarchy. This only works if the concept is not locked by some editor, and it will leave the concept with the new parent in locked mode.
+* lock - indicates the concept has been locked by some editor, you cannot move it.
 
-@robert: hier erscheint das neue Concept als locked
+@robert: hier erscheint das neue Concept als locked, im Dashboard nicht.
 
 * magnifier: quick concept view pops up
 
+Now you find "serious hobbies" as an unpublished (greyed) new top term.
+
 @robert: hier sehe ich "editorial team" gar nicht, da kein parent und kein top term. Ich hätte "editorial team" aber gerne dort hin geschoben. Wir haben da schon mal Lösungen dikutiert, ich dachte an eine Art ClipBoard am Rand, in dem alle verwaisten Konzepte zu sehen sind.
+
+What we don't see is the first concept we created in this session: editorial team. This is because it still has no parent and we did not make it a top concept. So it has no position in the hierarchy, some call it orphaned. 
+
+Would be nice to see such orphaned concepts i a shoe box somewhere on the screen, so you can move concepts from the shoe box to the tree and vice versa. But this has not been implemented yet.
+
+So we have to pick up the orphaned concept from the dashboard by clicking on its name in the concept list. 
+
+In the concept dialog we click "start editing".
+
+@robert: erst jetzt erscheint "Instance has been locked", das sollte schon nach dem ersten Speichern gelockt sein.
+
+Go down to the Relations group and start typing "serious ..." in the Broader term field. "serious hobbies" will appear to be selected. 
+
+The Relation group now shows a box for the selected Broader term. This box has a little x on the right to remove it. 
+
+Click Save. The concept dialog will show a new option header.
+
+Below the version info you have two new options:
+
+@robert: warum nicht schon nach dem ersten save?
+
+* send to review: will indicate to the publisher that you feel you have done.
+* unlock: this will allow other editors to take over.
+
+Now we go back to the hierarchy (Concepts in the menu bar) in draft mode, and we will find editorial team as a child node of serious hobbies.
+
+
+
+
+
+
 
 
 
