@@ -50,15 +50,12 @@ Click on save so far.
 
 In the following dialog you find version information and valid options. 
 * "Publish" is disabled, as you are Emma the editorial now. 
-* "Check Consistency" will try to detect logical mistakes (which is impossible in this state of work)
-* "Start Editing" continue editing this concept version.
-
-@robert - wo ist das entsperren?
+* "Check Consistency" will try to detect logical mistakes (@robert: there should be a warning: "out of hierarchy" )
+* "Send to review" will indicate to the publisher that you feel you have done.
+* "Unlock" will allow other editors to take over.
+* "Continue editing" - continue editing this concept version.
 
 Before we continue editing we examine the appearance of the new concept in the dashboard (click Dashboard in the menu bar).
-
-@robert: Das Concept hat kein locked by
-
 
 # Editing a Concept
 
@@ -68,58 +65,30 @@ Now look at the hierarchy again. Select "Draft" on the right which will show you
 
 The additional symbols of the draft mode are:
 * cross - move this concept to a different place in the hierarchy. This only works if the concept is not locked by some editor, and it will leave the concept with the new parent in locked mode.
-* lock - indicates the concept has been locked by some editor, you cannot move it.
-
-@robert: hier erscheint das neue Concept als locked, im Dashboard nicht.
-
+* lock - indicates the concept has been locked by another editor, you cannot move it.
 * magnifier: quick concept view pops up
 
 Now you find "serious hobbies" as an unpublished (greyed) new top term.
 
-@robert: hier sehe ich "editorial team" gar nicht, da kein parent und kein top term. Ich hätte "editorial team" aber gerne dort hin geschoben. Wir haben da schon mal Lösungen dikutiert, ich dachte an eine Art ClipBoard am Rand, in dem alle verwaisten Konzepte zu sehen sind.
-
 What we don't see is the first concept we created in this session: editorial team. This is because it still has no parent and we did not make it a top concept. So it has no position in the hierarchy, some call it orphaned. 
 
-Would be nice to see such orphaned concepts i a shoe box somewhere on the screen, so you can move concepts from the shoe box to the tree and vice versa. But this has not been implemented yet.
+Would be nice to see such orphaned concepts in a shoe box somewhere on the screen, so you can move concepts from the shoe box to the tree and vice versa. But this has not been implemented yet.
 
 So we have to pick up the orphaned concept from the dashboard by clicking on its name in the concept list. 
 
-In the concept dialog we click "start editing".
-
-@robert: erst jetzt erscheint "Instance has been locked", das sollte schon nach dem ersten Speichern gelockt sein.
+In the concept dialog we click "Continue editing".
 
 Go down to the Relations group and start typing "serious ..." in the Broader term field. "serious hobbies" will appear to be selected. 
 
 The Relation group now shows a box for the selected Broader term. This box has a little x on the right to remove it. 
 
-Click Save. The concept dialog will show a new option header.
-
-Below the version info you have two new options:
-
-@robert: warum nicht schon nach dem ersten save?
-
-* send to review: will indicate to the publisher that you feel you have done.
-* unlock: this will allow other editors to take over.
+Click Save. 
 
 Now we go back to the hierarchy (Concepts in the menu bar) in draft mode, and we will find editorial team as a child node of serious hobbies.
 
 # Options of the Reader
 
-Logout and log in again as Robert (reader@example.org). You will arrive in the dashboard. It will pretty much look the same as for the editor, but the options on the right are grayed, you cannot create concepts or collections.
-
-When you click on editorial team in the concept list, ...
-
-@robert: warum keine permission?
-
-Hierarchy:
-
-@robert: warum kein draft?
-
-Search:
-
-@robert: warum kann er editorial team nicht finden?
-
-Robert should be able to leave a comment, but this has not been implemented yet.
+The reader has not been truly implemented yet. The idea is to have some external domain expert who cannot edit anything but add comments. Those comments are not visible to the public but only to the editorial team.
 
 # Options of the Publisher
 
