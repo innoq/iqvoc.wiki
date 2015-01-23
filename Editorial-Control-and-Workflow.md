@@ -86,6 +86,10 @@ Click Save.
 
 Now we go back to the hierarchy (Concepts in the menu bar) in draft mode, and we will find editorial team as a child node of serious hobbies.
 
+As you think you are ready now go to both concepts and click "Unlock" and "Send to review".
+
+@robert: today the publisher can only publish a concept that has been unlocked. Unlock should only affect other editors. Send to review should not unlock only to the publisher.
+
 # Options of the Reader
 
 The reader has not been truly implemented yet. The idea is to have some external domain expert who cannot edit anything but add comments. Those comments are not visible to the public but only to the editorial team.
