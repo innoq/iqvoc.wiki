@@ -11,7 +11,7 @@ If you are the administrator the first thing to do is to modify your profile and
 1. Find yourself in the users list. Initially, there will be only you. Klick "edit" on the right.
 1. Edit your profile and password, click "save".
 
-If you are the only member of your editiorial team, you're done.
+If you are the only member of your editorial team, you're done.
 
 Large thesauri are usually maintained by a distributed team of domain experts and linguists. iQvoc supports different user roles with different rights for this scenario:
 
@@ -50,7 +50,9 @@ Click on save so far.
 
 In the following dialog you find version information and valid options. 
 * "Publish" is disabled, as you are Emma the editorial now. 
-* "Check Consistency" will try to detect logical mistakes (@robert: there should be a warning: "out of hierarchy" )
+* "Check Consistency" will try to detect logical mistakes
+
+_@note: there should be a warning: "out of hierarchy" in this state._
 * "Send to review" will indicate to the publisher that you feel you have done.
 * "Unlock" will allow other editors to take over.
 * "Continue editing" - continue editing this concept version.
@@ -66,13 +68,14 @@ Now look at the hierarchy again. Select "Draft" on the right which will show you
 The additional symbols of the draft mode are:
 * cross - move this concept to a different place in the hierarchy. This only works if the concept is not locked by some editor, and it will leave the concept with the new parent in locked mode.
 * lock - indicates the concept has been locked by another editor, you cannot move it.
+_@note: the lock is shown even when the concept has been unlocked before.
 * magnifier: quick concept view pops up
 
 Now you find "serious hobbies" as an unpublished (greyed) new top term.
 
 What we don't see is the first concept we created in this session: editorial team. This is because it still has no parent and we did not make it a top concept. So it has no position in the hierarchy, some call it orphaned. 
 
-Would be nice to see such orphaned concepts in a shoe box somewhere on the screen, so you can move concepts from the shoe box to the tree and vice versa. But this has not been implemented yet.
+_@note: Would be nice to see such orphaned concepts in a shoe box somewhere on the screen, so you can move concepts from the shoe box to the tree and vice versa. But this has not been implemented yet._
 
 So we have to pick up the orphaned concept from the dashboard by clicking on its name in the concept list. 
 
@@ -90,7 +93,7 @@ Now you're almost done. You are not happy about leaving "serious hobbies" withou
 
 As you think you are ready for now go to both concepts and click "Unlock" and "Send to review".
 
-@robert: today the publisher can only publish a concept that has been unlocked. Unlock should only affect other editors. Send to review should not unlock only to the publisher.
+_@note: today the publisher can only publish a concept that has been unlocked. Unlock should only affect other editors. Send to review should not unlock only to the publisher._
 
 # Options of the Reader
 
@@ -101,12 +104,10 @@ The reader has not been truly implemented yet. The idea is to have some external
 Logout and log in again as Pete (publisher@example.org).
 
 In the dashboard you can see both new concepts unlocked.
-@robert: should be still locked by Emma, but show sent-to-review in the State column.
+
+_@note: should be still locked by Emma, but show sent-to-review in the State column._
 
 In the concept dialog you have the same options as the editor (which means you can take over editing as well), but the Publish option is enabled.
 
 If you publish, this concept version will be visible to the public and disappear from the dashboard.
 As Emma has set a reminder in "Serious Hobbies" before, this concept remains in the dashboard even after it has been published.
-
-
-# 
