@@ -86,7 +86,9 @@ Click Save.
 
 Now we go back to the hierarchy (Concepts in the menu bar) in draft mode, and we will find editorial team as a child node of serious hobbies.
 
-As you think you are ready now go to both concepts and click "Unlock" and "Send to review".
+Now you're almost done. You are not happy about leaving "serious hobbies" without a definition, but currently you have no good idea, so you set a Reminder date in this concept.
+
+As you think you are ready for now go to both concepts and click "Unlock" and "Send to review".
 
 @robert: today the publisher can only publish a concept that has been unlocked. Unlock should only affect other editors. Send to review should not unlock only to the publisher.
 
@@ -98,12 +100,13 @@ The reader has not been truly implemented yet. The idea is to have some external
 
 Logout and log in again as Pete (publisher@example.org).
 
-In the dashboard ...
+In the dashboard you can see both new concepts unlocked.
+@robert: should be still locked by Emma, but show sent-to-review in the State column.
 
-@robert: send to review nicht in der State Spalte aufgeführt.
+In the concept dialog you have the same options as the editor (which means you can take over editing as well), but the Publish option is enabled.
 
-In the concept dialog ...
+If you publish, this concept version will be visible to the public and disappear from the dashboard.
+As Emma has set a reminder in "Serious Hobbies" before, this concept remains in the dashboard even after it has been published.
 
-@robert: kein publish?
 
 # 
