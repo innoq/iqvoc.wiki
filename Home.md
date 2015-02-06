@@ -38,6 +38,8 @@ transformation scripts.
 
 ## Editorial Control and Workflow
 
+see[Roles & rights](https://wiki.innoq.com/pages/viewpage.action?pageId=36766359)
+
 iQvoc is the perfect tool for a geographically distributed editorial team.
 Everyone works using the same data, on the Web.
 
