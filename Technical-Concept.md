@@ -161,7 +161,7 @@ Because of the many typed relations between models the domain model graphic only
 ### 5.3 Infrastructure
 
 #### 5.3.1 Server-side
-On the server-side iQvoc is based on Ruby on Rails 3 - it is compatible with a variety of SQL databases. Due to its relational database schema it is not compatible with non-relational databases such as graph-, document- or key-value stores.
+On the server-side iQvoc is based on Ruby on Rails - it is compatible with a variety of SQL databases. Due to its relational database schema it is not compatible with non-relational databases such as graph-, document- or key-value stores.
 
 The model layer is implemented using Rails' ActiveRecord ORM. Many model classes make heavy use of Single Table Inheritance (STI). E.g. the different kinds of a concept's *notes* are stored in the table *notes*. Some standard note types are: *Definitions*, *Change notes* and *Editorial notes*. Lots of the given classes share all of the attributes and don't employ significant amounts of custom logic so STI comes up as a suitable pattern.
 

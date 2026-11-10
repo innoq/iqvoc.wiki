@@ -11,11 +11,11 @@ default.
 
 For example, to export your current iQvoc database as N-Triples:
 
-    rake iqvoc:export TYPE=nt NAMESPACE='http://hobbies.com#'
+    rake iqvoc:export TYPE=nt NAMESPACE='http://hobbies.com/'
 
 To export as a ZIP archive:
 
-    rake iqvoc:export TYPE=nt NAMESPACE='http://hobbies.com#' ZIP=true
+    rake iqvoc:export TYPE=nt NAMESPACE='http://hobbies.com/' ZIP=true
 
 The output file will be named `<prefix>-<timestamp>.nt.zip` and contain
 `<prefix>-<timestamp>.nt` as the archive entry. `<prefix>` is `iqvoc-data` in
@@ -26,7 +26,7 @@ iQvoc's own initializer and can be changed in `config/initializers/iqvoc.rb`:
 To keep a stable download URL while the file name carries the creation date,
 use `LINK` to maintain a symlink pointing at the dump just written:
 
-    rake iqvoc:export TYPE=nt NAMESPACE='http://hobbies.com#' ZIP=true \
+    rake iqvoc:export TYPE=nt NAMESPACE='http://hobbies.com/' ZIP=true \
       LINK=public/export/umthes-dump.nt.zip
 
     public/export/umthes-dump.nt.zip -> umthes-2026-09-09_03-15.nt.zip
@@ -43,8 +43,8 @@ Apache needs `Options FollowSymLinks`).
 To write the export to a specific path, use `FILE`. The value is used as-is,
 so include the desired extension:
 
-    rake iqvoc:export TYPE=nt NAMESPACE='http://hobbies.com#' FILE=/tmp/vocab.nt
-    rake iqvoc:export TYPE=nt NAMESPACE='http://hobbies.com#' FILE=/tmp/vocab.nt ZIP=true
+    rake iqvoc:export TYPE=nt NAMESPACE='http://hobbies.com/' FILE=/tmp/vocab.nt
+    rake iqvoc:export TYPE=nt NAMESPACE='http://hobbies.com/' FILE=/tmp/vocab.nt ZIP=true
 
 When `ZIP=true` is set and `FILE` does not end in `.zip`, the suffix is
 appended automatically.
