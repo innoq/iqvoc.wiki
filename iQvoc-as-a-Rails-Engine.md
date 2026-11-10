@@ -26,40 +26,98 @@ iQvoc defines `ApplicationController` and `ApplicationHelper` in the top-level n
 Also remember to remove `app/views/layouts/application.html.erb` as iQvoc brings its own application layout file. Or, you can roll your own.
 
 ## Asset pipeline
-Probably your app comes with its own assets like CSS or JavaScript files. To properly use them in combination with iQvoc's core assets you have to structure your assets in a special manner to respect iQvoc's defaults; your asset directories have to look like this
 
-```
-app/assets/
-|-- images
-|-- javascripts
-|   |-- iqvoc_your_app_name
-|   |   |-- your_app_name.js
-|   |   |-- foo.js
-|   |   `-- manifest.js
-|   `-- manifest.js
-`-- stylesheets
-    |-- iqvoc_your_app_name
-    |   |-- your_app_name.css
-    |   |-- bar.css
-    |   `-- manifest.css
-    `-- manifest.css
-```
+iQvoc uses [Propshaft](https://github.com/rails/propshaft) together with
+`jsbundling-rails` (esbuild) and `cssbundling-rails` (Sass). Its JavaScript and
+stylesheets are consumed as an npm package, so add iQvoc (and any iQvoc gems
+your app uses) to your app's `package.json` and build your bundles into
+`app/assets/builds`:
 
-Your top-level `manifest.[js|css]` files should contain some defaults in order to load iQvoc's core assets. As an example, we show the expected contents for JavaScript assets. The same pattern must be applied to your CSS asset manifest.
-
-*app/assets/javascripts/manifest.js*
-```
-//= require framework
-//= require iqvoc/manifest
-
-//= require your_app_name/manifest
+*package.json*
+```json
+{
+  "scripts": {
+    "build": "esbuild app/javascript/*.* --bundle --sourcemap --format=esm --outdir=app/assets/builds --public-path=/assets",
+    "build:css": "sass ./app/assets/stylesheets/application.scss:./app/assets/builds/application.css --no-source-map --load-path=node_modules"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "sass": "^1.108.1"
+  },
+  "dependencies": {
+    "iqvoc": "github:innoq/iqvoc"
+  }
+}
 ```
 
-*app/assets/javascripts/your_app_name/manifest.js*
+A typical asset structure looks like this:
+
 ```
-//= require your_app_name/your_app_name
-//= require your_app_name/foo
-//= require your_app_name/bar
+app/
+|-- assets
+|   |-- builds
+|   `-- stylesheets
+|       |-- your_app_name
+|       |   `-- _manifest.scss
+|       |-- _manifest.scss
+|       `-- application.scss
+`-- javascript
+    |-- your_app_name
+    |   `-- manifest.js
+    |-- application.js
+    `-- manifest.js
 ```
 
-By suiting to this structure we are able to provide a sane and concise integration of both iQvoc's core assets as well as your  custom assets within Rails 3.1 standards.
+### JavaScript
+
+`application.js` is the esbuild entry point. It starts Rails UJS and imports
+the app's manifest. Starting UJS is the app's job, so keep it out of
+`manifest.js`. That way other apps or gems can still import the manifest as a
+library.
+
+*app/javascript/application.js*
+```js
+import Rails from '@rails/ujs'
+Rails.start()
+
+import './manifest'
+```
+
+*app/javascript/manifest.js*
+```js
+import 'iqvoc' // resolved through iqvoc's package.json "main"
+
+import './your_app_name/manifest'
+```
+
+iQvoc gems that build on other gems (e.g. `iqvoc_skosxl`) already import
+iQvoc's manifest, so importing the gem alone is enough.
+
+### Stylesheets
+
+*app/assets/stylesheets/application.scss*
+```scss
+@import 'manifest';
+```
+
+*app/assets/stylesheets/_manifest.scss*
+```scss
+@import 'iqvoc/app/assets/stylesheets/fontawesome';
+@import 'bootstrap-datepicker/dist/css/bootstrap-datepicker3.standalone';
+
+@import 'iqvoc/app/assets/stylesheets/iqvoc/settings/variables';
+@import 'iqvoc/app/assets/stylesheets/iqvoc/manifest';
+
+@import './your_app_name/manifest';
+```
+
+### Development
+
+`bin/dev` starts the Rails server and the JS and CSS watchers listed in
+`Procfile.dev` via foreman:
+
+```
+web: bin/rails server
+js: npm run build -- --watch
+css: npm run build:css -- --watch
+```
